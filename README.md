@@ -6,6 +6,8 @@
 
 ![Excel sales and distribution dashboard for 2025](Operations.png)
 
+[Data flow and definitions](01_Project_Requirements/Portfolio_Architecture.md) · [Current file checksums](Current_SHA256.txt)
+
 ## Sales review
 
 Select the year in C5 and the market in F5 on Dashboard. Monthly shows the calculations and Pivot compares states. Product review ranks 24 products within category across both years. Its filters work independently of Dashboard.
