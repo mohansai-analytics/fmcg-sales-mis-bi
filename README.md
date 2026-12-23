@@ -1,36 +1,41 @@
 # FMCG sales and distribution
 
-In 2026-10, selected channels reached 126,490.00 USD million, compared with 125,042.00 a year earlier. This US benchmark is separate from the synthetic operating case in INR.
+**The simulated distributor sold ₹97.45 million in 2025, ₹3.36 million below plan.** Sales rose 14.8% against 2024. Andhra Pradesh had the largest annual gap. Start with the territory breakdown, then check whether weak product margins or dispatch delays warrant investigation. The figures describe a fictional distributor.
 
-![Excel dashboard](Excel.png)
+[Operations workbook](Operations.xlsx) · [Management PDF](Management.pdf) · [Commercial analysis](Synthetic/08_Project_Insights/Findings.md) · [Reconciliation](Verification/Reconciliation.csv)
 
-## Management question
+![Excel sales and distribution dashboard for 2025](Operations.png)
 
-Compare grocery, beer/wine/liquor retailers and health or personal care stores. These are store classifications. The selected sum does not represent all FMCG products. Check outlet coverage and pack mix in the slowest growing channel before adding new promotions.
+## Sales review
 
-## Operating case
+Select the year in C5 and the market in F5 on Dashboard. Monthly shows the calculations and Pivot compares states. Product review ranks 24 products within category across both years. Its filters work independently of Dashboard.
 
-D9 in 2025-10 recorded the largest sales shortfall (INR) at 79,509.01. Ties show the first occurrence. Check distributor shortfalls before increasing discounts. Delayed counts orders dispatched more than two calendar days after invoice.
+| Task | Files |
+|---|---|
+| Trace invoice lines | [24 monthly exports](Synthetic/02_Datasets/Raw) · [Master tables](Synthetic/02_Datasets/Master_Data) · [Accepted sales](Synthetic/02_Datasets/Cleaned) |
+| Reproduce cleaning | [Cleaning script](Synthetic/tools/clean.py) · [Power Query](Synthetic/04_Power_Query) · [Correction log](Synthetic/07_Documentation/Corrections.csv) |
+| Check definitions | [Data dictionary](Synthetic/07_Documentation/Data_Dictionary.md) · [KPIs](Synthetic/01_Project_Requirements/KPIs.md) · [Guide](Synthetic/07_Documentation/Guide.md) |
+| Run PostgreSQL | [Schema and queries](Synthetic/05_SQL) · [Instructions](Synthetic/05_SQL/Run.md) · [Results](Synthetic/Query_Results) · [Additional scorecard query](Verification/06_Scorecard.sql) |
+| Inspect the sales model | [Power BI project](Synthetic/PowerBI) · [DAX](Synthetic/PowerBI/Measures.md) · [Expected controls](Synthetic/PowerBI/START_HERE.md) |
 
+Run the operating scripts from Synthetic. The sales model has a separate plan table to avoid multiplying targets by the number of invoices.
 
-## Downloads
+## US benchmark
 
-[Project ZIP](FMCG_Sales_MIS.zip) · [Benchmark workbook](Review.xlsx) · [Management PDF](Management.pdf) · [File list and SHA-256 checksums](SHA256SUMS.txt)
+[Review workbook](Review.xlsx) · [Original series](Raw_Data) · [Cleaned series](Cleaned_Data) · [Sources and units](Documentation/Sources.md) · [Quality report](Data_Quality_Report/Checks.md)
 
-Extract the ZIP before opening the files. The file list uses paths inside the archive. It includes the original public extracts, cleaned tables, SQL scripts and exported results. The Synthetic folder holds a separate simulated case. Public and simulated records are never joined.
+US Census Bureau monthly figures from FRED cover grocery, beverage and health or personal care stores. The unadjusted combined value was **USD 126,490 million in October 2026** against USD 125,042 million one year earlier. The totals cover selected store groups only. They have no financial relationship to the INR simulation.
 
-[Simulated operations workbook](Operations.xlsx)
+![US channels Excel dashboard](Excel.png)
 
-![Simulated operations dashboard](Operations.png)
+Choose 6 or 12 periods in H5. Pivot reports monthly averages within each year. Run the [public database scripts](Database) from the repository root, then inspect [analysis SQL](SQL_Queries) and [results](Query_Results).
 
-Power BI sources are provided as PBIP projects inside the ZIP. Power BI Desktop testing and PBIX export remain outstanding. The images above show spreadsheet dashboards.
+## Power BI and test coverage
 
-# Consumer staples channels
+The [three-page project](PowerBI) keeps public and simulated tables independent. The [five-page sales project](Synthetic/PowerBI) uses detailed invoice lines. Download the repository via Code → Download ZIP to keep each Sales.pbip beside its report and model directories.
 
-US Census Bureau via FRED, Federal Reserve Bank of St. Louis. Retrieved 23 December 2026. Public domain, citation requested. The CSV files in Raw_Data retain the downloaded bytes. The three store groups are unadjusted. Data can be revised.
+[Verification report](Verification/Checks.md) · [Page inventory](Verification/PowerBI_Pages.csv) · [Original archive audit](Verification/Archive_Audit.csv)
 
-* a = [Grocery](https://fred.stlouisfed.org/series/MRTSSM4451USN), USD million. [CSV](https://fred.stlouisfed.org/graph/fredgraph.csv?id=MRTSSM4451USN)
-* b = [Beverage stores](https://fred.stlouisfed.org/series/MRTSSM4453USN), USD million. [CSV](https://fred.stlouisfed.org/graph/fredgraph.csv?id=MRTSSM4453USN)
-* c = [Health and care](https://fred.stlouisfed.org/series/MRTSSM446USN), USD million. [CSV](https://fred.stlouisfed.org/graph/fredgraph.csv?id=MRTSSM446USN)
+Power BI Desktop was unavailable. PBIX export, visual interactions, DAX execution and refresh remain outstanding. The previews are Excel renders. The workbooks contain PivotTables and ordinary charts. The optional [Windows Excel module](Synthetic/03_Excel/Desktop_Extension.bas) for extra pivot controls has not been run.
 
-One observation per period start and series. The series table defines units and labels. The performance table pivots observations by exact period. The indicator is a+b+c. Raw files are independent of the synthetic operating example.
+The [original backup](FMCG_Sales_MIS.zip) and its [checksums](SHA256SUMS.txt) preserve the earlier snapshot. Use the root workbooks for the corrected PivotTable label and product analysis. The workbook under Synthetic/03_Excel is the original version.
