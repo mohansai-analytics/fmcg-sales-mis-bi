@@ -1,14 +1,35 @@
-# MIS portfolio architecture
+# FMCG reporting architecture
 
-Each repository owns its raw inputs, canonical dimensions, accepted facts, transformation rules, reporting workbook, PostgreSQL scripts, semantic model and test evidence. All observations are synthetic. Monetary amounts use INR. Rates use summed numerators and denominators. Show unavailable rates for zero denominators.
+## Public retail benchmark
 
-| Repository | Primary events and keys | Shared reporting dimensions | Control and decision |
-|---|---|---|---|
-| fmcg-sales-mis-bi | Invoice + line, one order per invoice. Separate distributor-month plan | Invoice date, geography, outlet, distributor, rep, SKU, dispatch centre | Bridge gross to net and cost. Separate order delays from short shipments. Review target gaps by territory. |
-| hr-workforce-mis | Employee-day attendance, leave request, employee-month payroll and month-end employee snapshot | Employee, department, location, day | Reconcile opening workforce plus hires less exits with closing headcount. Compute exits over mean opening and closing staff. Exclude nonworking days from attendance. |
-| retail-sales-profitability | Receipt + line, linked return events, store-month plan | Store, SKU, customer segment, region, date | Cap cumulative returned units at sold quantity. Reverse original cost and selling price. Compare cohort return rates separately from posting-month margin. |
-| inventory-supply-chain-mis | Warehouse-SKU-day balances, signed movement ID, PO line, receipt and dispatch events | Warehouse, supplier, product, lot, date | Opening plus signed movements equals closing. Never add daily balances across time. Age residual lots by receipt date. Measure delivery against promised dates. |
-| financial-operational-mis | Journal line, department-account-month budget, operating unit-month targets and outputs | Account, department, calendar, operating unit | Reconcile debit and credit totals per journal. Compare actual to budget at common grain with separate favourable sign for expenses. Measure cost per completed unit. |
+US Census Bureau sales series from FRED are public observations in USD millions. The three store groups cover grocery, beverage and health or personal care retailers. Their sum is a selected-channel indicator. It cannot be used to estimate the simulated distributor’s market share.
 
-## Distribution and review
-Use one-way dimension filters. Prevent a plan from repeating on transaction lines. Keep source files separate from corrected data and document corrections by key. Each release must identify its observation window, source totals, independent result checks, desktop test status and Git commit. A repository's initial commit only establishes its location. Publish a dataset and its workbook together after validating the same snapshot. Do not infer a software test from a design document.
+## Simulated distributor
+
+Navodaya is fictional. Its Indian sales records are denominated in INR. The primary key combines invoice and line number. Each invoice maps to one order. Distributor and calendar month identify a plan row. Aggregate invoice lines to the plan grain before comparing actuals with target.
+
+```mermaid
+flowchart TD
+    A[FRED series] --> B[Public observations]
+    B --> C[PostgreSQL mis_1]
+    C --> D[Channel indicators]
+    E[Monthly invoice files] --> F[Validated invoice lines]
+    G[Master records] --> F
+    F --> H[PostgreSQL navodaya_mis]
+    I[Distributor plans] --> H
+    H --> J[Distributor scorecard]
+    F --> K[Operating dashboard inputs]
+    I --> K
+```
+
+Use the repository root for public SQL and the Synthetic directory for company SQL. Review.xlsx contains the public dashboard and a separate copy of the operating summary. Operations.xlsx is the current company workbook. The historical workbook kept with the original synthetic project predates the product review sheet.
+
+The three-page PBIP project uses disconnected public and operating snapshots. The five-page project under Synthetic uses nine tables and ten relationships. Source definitions are available for inspection. Power BI Desktop execution remains untested. The workbook images are Excel previews.
+
+## Controls
+
+* Check coverage for all three public series on every period date.
+* Reconcile gross sales less discount to net sales, then deduct cost of goods to obtain gross profit.
+* Count distinct orders. A dispatch more than two calendar days after invoicing is late.
+* Calculate fill rate using total packs shipped divided by total packs requested.
+* Review the SQL result files and Verification folder for actual test evidence.
