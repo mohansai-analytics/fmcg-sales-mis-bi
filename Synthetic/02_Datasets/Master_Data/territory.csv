@@ -1,0 +1,61 @@
+geo_id,state,market
+1,Andhra Pradesh,Visakhapatnam
+2,Andhra Pradesh,Vijayawada
+3,Andhra Pradesh,Guntur
+4,Andhra Pradesh,Tirupati
+5,Telangana,Hyderabad
+6,Telangana,Warangal
+7,Telangana,Karimnagar
+8,Telangana,Nizamabad
+9,Karnataka,Bengaluru
+10,Karnataka,Mysuru
+11,Karnataka,Mangaluru
+12,Karnataka,Hubballi
+13,Tamil Nadu,Chennai
+14,Tamil Nadu,Coimbatore
+15,Tamil Nadu,Madurai
+16,Tamil Nadu,Salem
+17,Kerala,Kochi
+18,Kerala,Thiruvananthapuram
+19,Kerala,Kozhikode
+20,Kerala,Thrissur
+21,Maharashtra,Mumbai
+22,Maharashtra,Pune
+23,Maharashtra,Nagpur
+24,Maharashtra,Nashik
+25,Gujarat,Ahmedabad
+26,Gujarat,Surat
+27,Gujarat,Vadodara
+28,Gujarat,Rajkot
+29,Rajasthan,Jaipur
+30,Rajasthan,Jodhpur
+31,Rajasthan,Udaipur
+32,Rajasthan,Kota
+33,Madhya Pradesh,Indore
+34,Madhya Pradesh,Bhopal
+35,Madhya Pradesh,Gwalior
+36,Madhya Pradesh,Jabalpur
+37,Uttar Pradesh,Lucknow
+38,Uttar Pradesh,Kanpur
+39,Uttar Pradesh,Noida
+40,Uttar Pradesh,Varanasi
+41,West Bengal,Kolkata
+42,West Bengal,Howrah
+43,West Bengal,Durgapur
+44,West Bengal,Siliguri
+45,Odisha,Bhubaneswar
+46,Odisha,Cuttack
+47,Odisha,Rourkela
+48,Odisha,Puri
+49,Delhi,New Delhi
+50,Delhi,Dwarka
+51,Delhi,Rohini
+52,Delhi,Shahdara
+53,Chandigarh,Sector 17
+54,Chandigarh,Sector 22
+55,Chandigarh,Sector 35
+56,Chandigarh,Manimajra
+57,Puducherry,Puducherry
+58,Puducherry,Karaikal
+59,Puducherry,Mahe
+60,Puducherry,Yanam

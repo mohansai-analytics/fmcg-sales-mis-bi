@@ -1,0 +1,4 @@
+# Power BI Desktop project
+Open Sales.pbip with its adjacent folders and refresh. Power Query imports two compressed snapshots from the cleaned public performance and synthetic monthly operating data. The tables intentionally have no relationship. National figures and simulated business results must never be combined. Public cards show the last selected period. Year and quarter selections affect visible trends. The other two pages use the company table only. Company opening and closing balances use the boundary months. Check the public KPI against Business_Analysis/Review.md after clearing filters.
+
+The project has three defined pages. Embedded values were decoded and compared with the source, and report JSON, field references and visual geometry were checked. Native Power BI rendering, interactions, refresh and DAX have not been tested. No PBIX is included.

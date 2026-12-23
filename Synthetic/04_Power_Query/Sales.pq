@@ -1,0 +1,23 @@
+let
+    Root = ProjectRoot & "/02_Datasets/",
+    ReadCsv = (b as binary) as table => Table.PromoteHeaders(Csv.Document(b,[Delimiter=",",Encoding=65001,QuoteStyle=QuoteStyle.Csv]),[PromoteAllScalars=true]),
+    Files = Table.SelectRows(Folder.Files(Root & "Raw"),each Text.Lower([Extension])=".csv"),
+    Raw = Table.Combine(List.Transform(Files[Content], each ReadCsv(_))),
+    Unique = Table.Distinct(Raw),
+    Checked = if Table.RowCount(Table.Distinct(Unique,{"invoice","line_no"})) <> Table.RowCount(Unique) then error "Conflicting line keys" else Unique,
+    Parsed = Table.TransformColumns(Checked,{{"invoice_date",each try Date.FromText(_,[Format="yyyy-MM-dd",Culture="en-GB"]) otherwise Date.FromText(_,[Format="dd/MM/yyyy",Culture="en-GB"]),type date}}),
+    Typed = Table.TransformColumnTypes(Parsed,List.Transform({"line_no","geo_id","dist_id","outlet_id","rep_id","warehouse_id","sku","requested","packs","discount_bp"},each {_,Int64.Type}) & {{"unit_cost",Currency.Type},{"price",Currency.Type},{"order_date",type date},{"dispatch_date",type date}},"en-CA"),
+    Lookup = (f as text,key as text) => Table.TransformColumnTypes(ReadCsv(File.Contents(Root & "Master_Data/" & f & ".csv")),{{key,Int64.Type}}),
+    Sku = Table.NestedJoin(Table.RemoveColumns(Typed,{"product","state"}),{"sku"},Lookup("product","sku"),{"sku"},"p",JoinKind.LeftOuter),
+    Area = Table.NestedJoin(Sku,{"geo_id"},Lookup("territory","geo_id"),{"geo_id"},"g",JoinKind.LeftOuter),
+    Names = Table.ExpandTableColumn(Table.ExpandTableColumn(Area,"g",{"state"}),"p",{"product"}),
+    Valid = Table.SelectRows(Names,each [product]<>null and [state]<>null and [invoice]<>null and Text.Trim([invoice])<>"" and [packs]>0 and [requested]>=[packs] and [order_date]<=[invoice_date] and [invoice_date]<=[dispatch_date] and [discount_bp]>=0 and [discount_bp]<10000),
+    Safe = if Table.RowCount(Valid)<>Table.RowCount(Checked) then error "Inspect keys, dates or quantities" else Valid,
+    Gross = Table.AddColumn(Safe,"gross",each [packs]*[price],Currency.Type),
+    Discount = Table.AddColumn(Gross,"discount",each Number.IntegerDivide(Number.Round([gross]*100,0)*[discount_bp]+5000,10000)/100,Currency.Type),
+    Net = Table.AddColumn(Discount,"net",each [gross]-[discount],Currency.Type),
+    Cost = Table.AddColumn(Net,"cogs",each [packs]*[unit_cost],Currency.Type),
+    Profit = Table.AddColumn(Cost,"profit",each [net]-[cogs],Currency.Type),
+    Flag = Table.AddColumn(Profit,"late",each if Duration.Days([dispatch_date]-[invoice_date])>2 then 1 else 0,Int64.Type),
+    Sales = Table.AddColumn(Flag,"month_start",each Date.StartOfMonth([invoice_date]),type date)
+in Sales

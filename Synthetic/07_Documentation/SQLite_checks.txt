@@ -1,0 +1,9 @@
+PASS | 2880 month-distributor groups match independent SQLite aggregation of invoice lines and targets. Unique keys and amount tests passed.
+select Year,round(sum(Net),2),round(sum(Profit),2),sum(Orders),sum(Delayed),sum(Target),sum(Packs),sum(Requested) from monthly group by Year
+[(2024, 84866657.85, 21724861.47, 14218, 1935, 93339100, 1669674, 1680258), (2025, 97449018.95, 25516343.81, 15429, 2059, 100806400, 1825890, 1837584)]
+select state,round(sum(Net)-sum(Target),2) gap from monthly where Year=2025 group by state order by gap limit 3
+[('Andhra Pradesh', -806909.96), ('Maharashtra', -772444.63), ('Odisha', -367724.62)]
+select hub,count(distinct invoice) n,count(distinct case when late=1 then invoice end) l from sales join warehouse using(warehouse_id) group by hub order by 1.0*count(distinct case when late=1 then invoice end)/count(distinct invoice) desc limit 3
+[('Lucknow', 4002, 899), ('Hyderabad', 2017, 263), ('Vijayawada', 2038, 259)]
+select category,round(sum(net),2),round(sum(profit),2) from sales join product using(sku) group by category
+[('Beverages', 34554308.48, 9352229.48), ('Chocolate', 42110415.2, 13286078.36), ('Packaged food', 66975651.77, 15091600.07), ('Snacks', 38675301.35, 9511297.37)]

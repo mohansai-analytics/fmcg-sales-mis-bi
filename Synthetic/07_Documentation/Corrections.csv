@@ -1,0 +1,1453 @@
+source,row,invoice,line,field,before,after
+2024-01.csv,2,INV000001,1,product, CHIPS 50G ,Chips 50g
+2024-01.csv,2,INV000001,1,state,,Uttar Pradesh
+2024-01.csv,2,INV000001,1,invoice_date,09/01/2024,2024-01-09
+2024-01.csv,3,INV000001,1,duplicate,,remove
+2024-01.csv,116,INV000051,1,product, CHIPS 50G ,Chips 50g
+2024-01.csv,229,INV000100,1,product, MANGO 250ML ,Mango 250ml
+2024-01.csv,244,INV000105,2,state,,Rajasthan
+2024-01.csv,342,INV000137,2,product, BHUJIA 150G ,Bhujia 150g
+2024-01.csv,382,INV000153,1,invoice_date,09/01/2024,2024-01-09
+2024-01.csv,405,INV000160,1,duplicate,,remove
+2024-01.csv,456,INV000178,2,product, TRUFFLE 100G ,Truffle 100g
+2024-01.csv,486,INV000189,1,state,,Madhya Pradesh
+2024-01.csv,569,INV000218,2,product, PEANUTS 100G ,Peanuts 100g
+2024-01.csv,682,INV000262,2,product, TRUFFLE 100G ,Truffle 100g
+2024-01.csv,727,INV000279,1,state,,Puducherry
+2024-01.csv,762,INV000289,2,invoice_date,06/01/2024,2024-01-06
+2024-01.csv,795,INV000302,2,product, PUFFS 40G ,Puffs 40g
+2024-01.csv,807,INV000306,2,duplicate,,remove
+2024-01.csv,909,INV000340,1,product, COLA 750ML ,Cola 750ml
+2024-01.csv,969,INV000361,1,state,,Rajasthan
+2024-01.csv,1022,INV000382,4,product, PASTA 500G ,Pasta 500g
+2024-01.csv,1135,INV000425,1,product, CHIPS 50G ,Chips 50g
+2024-01.csv,1142,INV000427,4,invoice_date,09/01/2024,2024-01-09
+2024-01.csv,1209,INV000453,1,duplicate,,remove
+2024-01.csv,1211,INV000453,3,state,,West Bengal
+2024-01.csv,1249,INV000464,3,product, PEANUTS 100G ,Peanuts 100g
+2024-01.csv,1362,INV000510,2,product, PUFFS 40G ,Puffs 40g
+2024-01.csv,1452,INV000543,2,state,,Odisha
+2024-01.csv,1475,INV000551,1,product, APPLE 1L ,Apple 1L
+2024-01.csv,1522,INV000568,2,invoice_date,11/01/2024,2024-01-11
+2024-01.csv,1588,INV000591,5,product, POHA 500G ,Poha 500g
+2024-01.csv,1611,INV000599,2,duplicate,,remove
+2024-01.csv,1694,INV000628,3,state,,Gujarat
+2024-01.csv,1702,INV000631,1,product, CHIPS 50G ,Chips 50g
+2024-01.csv,1815,INV000673,3,product, MURUKKU 200G ,Murukku 200g
+2024-01.csv,1902,INV000705,3,invoice_date,15/01/2024,2024-01-15
+2024-01.csv,1928,INV000716,1,product, MIXTURE 200G ,Mixture 200g
+2024-01.csv,1935,INV000719,2,state,,Puducherry
+2024-01.csv,2013,INV000748,4,duplicate,,remove
+2024-01.csv,2042,INV000759,3,product, VERMICELLI 400G ,Vermicelli 400g
+2024-01.csv,2155,INV000802,2,product, CHIPS 50G ,Chips 50g
+2024-01.csv,2177,INV000810,1,state,,Delhi
+2024-01.csv,2268,INV000842,3,product, PUFFS 40G ,Puffs 40g
+2024-01.csv,2282,INV000846,4,invoice_date,01/01/2024,2024-01-01
+2024-01.csv,2381,INV000883,1,product, LIME 300ML ,Lime 300ml
+2024-01.csv,2415,INV000897,2,duplicate,,remove
+2024-01.csv,2419,INV000898,4,state,,Andhra Pradesh
+2024-01.csv,2495,INV000929,1,product, MURUKKU 200G ,Murukku 200g
+2024-01.csv,2608,INV000970,4,product, PEANUTS 100G ,Peanuts 100g
+2024-01.csv,2660,INV000991,3,state,,Delhi
+2024-01.csv,2662,INV000992,1,invoice_date,29/01/2024,2024-01-29
+2024-01.csv,2721,INV001011,3,product, POHA 500G ,Poha 500g
+2024-02.csv,19,INV001048,1,duplicate,,remove
+2024-02.csv,37,INV001054,1,product, MURUKKU 200G ,Murukku 200g
+2024-02.csv,104,INV001079,1,state,,Andhra Pradesh
+2024-02.csv,150,INV001095,4,product, WAFER 25G ,Wafer 25g
+2024-02.csv,244,INV001132,2,invoice_date,15/02/2024,2024-02-15
+2024-02.csv,263,INV001138,3,product, PASTA 500G ,Pasta 500g
+2024-02.csv,345,INV001167,2,state,,Gujarat
+2024-02.csv,376,INV001177,2,product, PASTA 500G ,Pasta 500g
+2024-02.csv,421,INV001192,3,duplicate,,remove
+2024-02.csv,490,INV001221,4,product, NOODLES 280G ,Noodles 280g
+2024-02.csv,587,INV001255,3,state,,Kerala
+2024-02.csv,603,INV001262,2,product, OATS 1KG ,Oats 1kg
+2024-02.csv,624,INV001271,1,invoice_date,28/02/2024,2024-02-28
+2024-02.csv,716,INV001306,1,product, CHIPS 50G ,Chips 50g
+2024-02.csv,823,INV001342,1,duplicate,,remove
+2024-02.csv,829,INV001343,3,state,,Tamil Nadu
+2024-02.csv,830,INV001343,4,product, WAFER 25G ,Wafer 25g
+2024-02.csv,943,INV001388,5,product, PASTA 500G ,Pasta 500g
+2024-02.csv,1004,INV001410,1,invoice_date,15/02/2024,2024-02-15
+2024-02.csv,1056,INV001431,1,product, LIME 300ML ,Lime 300ml
+2024-02.csv,1070,INV001435,5,state,,West Bengal
+2024-02.csv,1169,INV001473,1,product, MANGO 250ML ,Mango 250ml
+2024-02.csv,1225,INV001491,3,duplicate,,remove
+2024-02.csv,1283,INV001513,2,product, COCOA BITES 50G ,Cocoa bites 50g
+2024-02.csv,1312,INV001529,1,state,,Maharashtra
+2024-02.csv,1384,INV001554,2,invoice_date,26/02/2024,2024-02-26
+2024-02.csv,1396,INV001559,2,product, DARK BAR 80G ,Dark bar 80g
+2024-02.csv,1509,INV001603,1,product, PUFFS 40G ,Puffs 40g
+2024-02.csv,1553,INV001619,1,state,,Karnataka
+2024-02.csv,1622,INV001644,4,product, MURUKKU 200G ,Murukku 200g
+2024-02.csv,1627,INV001647,1,duplicate,,remove
+2024-02.csv,1736,INV001685,2,product, CEREAL 300G ,Cereal 300g
+2024-02.csv,1764,INV001697,2,invoice_date,09/02/2024,2024-02-09
+2024-02.csv,1795,INV001710,3,state,,Maharashtra
+2024-02.csv,1849,INV001729,1,product, TEA 500ML ,Tea 500ml
+2024-02.csv,1962,INV001767,2,product, PUFFS 40G ,Puffs 40g
+2024-02.csv,2029,INV001793,1,duplicate,,remove
+2024-02.csv,2037,INV001796,1,state,,Odisha
+2024-02.csv,2076,INV001809,3,product, MIXTURE 200G ,Mixture 200g
+2024-02.csv,2144,INV001832,1,invoice_date,22/02/2024,2024-02-22
+2024-02.csv,2189,INV001846,5,product, POHA 500G ,Poha 500g
+2024-02.csv,2278,INV001881,1,state,,Telangana
+2024-02.csv,2302,INV001890,3,product, OATS 1KG ,Oats 1kg
+2024-02.csv,2415,INV001931,4,product, VERMICELLI 400G ,Vermicelli 400g
+2024-02.csv,2431,INV001937,1,duplicate,,remove
+2024-02.csv,2520,INV001970,3,state,,Rajasthan
+2024-02.csv,2524,INV001971,3,invoice_date,21/02/2024,2024-02-21
+2024-02.csv,2529,INV001973,2,product, APPLE 1L ,Apple 1L
+2024-02.csv,2642,INV002017,1,product, APPLE 1L ,Apple 1L
+2024-03.csv,18,INV002056,1,product, LIME 300ML ,Lime 300ml
+2024-03.csv,24,INV002058,1,state,,Maharashtra
+2024-03.csv,96,INV002083,1,duplicate,,remove
+2024-03.csv,132,INV002095,2,product, PUFFS 40G ,Puffs 40g
+2024-03.csv,167,INV002107,2,invoice_date,04/03/2024,2024-03-04
+2024-03.csv,245,INV002135,3,product, WAFER 25G ,Wafer 25g
+2024-03.csv,266,INV002144,1,state,,Delhi
+2024-03.csv,358,INV002181,1,product, TEA 500ML ,Tea 500ml
+2024-03.csv,471,INV002226,2,product, BHUJIA 150G ,Bhujia 150g
+2024-03.csv,498,INV002235,3,duplicate,,remove
+2024-03.csv,508,INV002239,1,state,,Tamil Nadu
+2024-03.csv,547,INV002253,3,invoice_date,24/03/2024,2024-03-24
+2024-03.csv,585,INV002266,2,product, MURUKKU 200G ,Murukku 200g
+2024-03.csv,698,INV002314,1,product, CHIPS 50G ,Chips 50g
+2024-03.csv,749,INV002336,2,state,,Telangana
+2024-03.csv,811,INV002358,1,product, CHIPS 50G ,Chips 50g
+2024-03.csv,900,INV002390,1,duplicate,,remove
+2024-03.csv,925,INV002400,1,product, PEANUTS 100G ,Peanuts 100g
+2024-03.csv,927,INV002400,3,invoice_date,21/03/2024,2024-03-21
+2024-03.csv,991,INV002425,3,state,,Gujarat
+2024-03.csv,1038,INV002443,4,product, NOODLES 280G ,Noodles 280g
+2024-03.csv,1151,INV002486,1,product, BHUJIA 150G ,Bhujia 150g
+2024-03.csv,1232,INV002514,2,state,,Andhra Pradesh
+2024-03.csv,1264,INV002525,2,product, LIME 300ML ,Lime 300ml
+2024-03.csv,1302,INV002540,2,duplicate,,remove
+2024-03.csv,1307,INV002542,2,invoice_date,27/03/2024,2024-03-27
+2024-03.csv,1378,INV002572,1,product, COLA 750ML ,Cola 750ml
+2024-03.csv,1474,INV002600,3,state,,Karnataka
+2024-03.csv,1491,INV002607,1,product, PEANUTS 100G ,Peanuts 100g
+2024-03.csv,1604,INV002650,2,product, MURUKKU 200G ,Murukku 200g
+2024-03.csv,1686,INV002678,4,invoice_date,20/03/2024,2024-03-20
+2024-03.csv,1704,INV002685,1,duplicate,,remove
+2024-03.csv,1716,INV002690,2,state,,Delhi
+2024-03.csv,1718,INV002691,1,product, BHUJIA 150G ,Bhujia 150g
+2024-03.csv,1831,INV002732,1,product, COLA 750ML ,Cola 750ml
+2024-03.csv,1944,INV002770,3,product, NOODLES 280G ,Noodles 280g
+2024-03.csv,1957,INV002775,1,state,,Gujarat
+2024-03.csv,2057,INV002809,2,product, LIME 300ML ,Lime 300ml
+2024-03.csv,2066,INV002812,3,invoice_date,18/03/2024,2024-03-18
+2024-03.csv,2106,INV002826,2,duplicate,,remove
+2024-03.csv,2171,INV002851,3,product, ALMOND 60G ,Almond 60g
+2024-03.csv,2199,INV002861,4,state,,Gujarat
+2024-03.csv,2284,INV002891,2,product, ALMOND 60G ,Almond 60g
+2024-03.csv,2397,INV002930,3,product, VERMICELLI 400G ,Vermicelli 400g
+2024-03.csv,2440,INV002947,4,state,,Uttar Pradesh
+2024-03.csv,2446,INV002949,2,invoice_date,22/03/2024,2024-03-22
+2024-03.csv,2508,INV002972,4,duplicate,,remove
+2024-03.csv,2511,INV002973,3,product, PEANUTS 100G ,Peanuts 100g
+2024-03.csv,2624,INV003013,2,product, PASTA 500G ,Pasta 500g
+2024-03.csv,2682,INV003034,2,state,,Madhya Pradesh
+2024-03.csv,2737,INV003054,3,product, POHA 500G ,Poha 500g
+2024-03.csv,2826,INV003087,1,invoice_date,29/03/2024,2024-03-29
+2024-03.csv,2850,INV003096,2,product, TEA 500ML ,Tea 500ml
+2024-03.csv,2910,INV003115,4,duplicate,,remove
+2024-03.csv,2924,INV003119,3,state,,Maharashtra
+2024-03.csv,2964,INV003133,2,product, MIXTURE 200G ,Mixture 200g
+2024-04.csv,2,INV003175,1,product, MANGO 250ML ,Mango 250ml
+2024-04.csv,90,INV003210,1,state,,Maharashtra
+2024-04.csv,115,INV003220,1,product, PASTA 500G ,Pasta 500g
+2024-04.csv,131,INV003224,4,invoice_date,09/04/2024,2024-04-09
+2024-04.csv,228,INV003262,1,product, LIME 300ML ,Lime 300ml
+2024-04.csv,237,INV003265,3,duplicate,,remove
+2024-04.csv,332,INV003303,2,state,,Rajasthan
+2024-04.csv,342,INV003307,2,product, PUFFS 40G ,Puffs 40g
+2024-04.csv,455,INV003349,2,product, TEA 500ML ,Tea 500ml
+2024-04.csv,511,INV003370,1,invoice_date,16/04/2024,2024-04-16
+2024-04.csv,568,INV003391,5,product, VERMICELLI 400G ,Vermicelli 400g
+2024-04.csv,573,INV003393,3,state,,Tamil Nadu
+2024-04.csv,639,INV003414,4,duplicate,,remove
+2024-04.csv,682,INV003429,5,product, VERMICELLI 400G ,Vermicelli 400g
+2024-04.csv,795,INV003470,1,product, MANGO 250ML ,Mango 250ml
+2024-04.csv,815,INV003477,2,state,,Chandigarh
+2024-04.csv,891,INV003507,2,invoice_date,24/04/2024,2024-04-24
+2024-04.csv,908,INV003514,1,product, LIME 300ML ,Lime 300ml
+2024-04.csv,1021,INV003563,4,product, NOODLES 280G ,Noodles 280g
+2024-04.csv,1041,INV003570,3,duplicate,,remove
+2024-04.csv,1057,INV003576,4,state,,Rajasthan
+2024-04.csv,1135,INV003604,1,product, MANGO 250ML ,Mango 250ml
+2024-04.csv,1248,INV003647,3,product, MURUKKU 200G ,Murukku 200g
+2024-04.csv,1271,INV003656,2,invoice_date,24/04/2024,2024-04-24
+2024-04.csv,1298,INV003666,1,state,,Rajasthan
+2024-04.csv,1361,INV003688,3,product, TRUFFLE 100G ,Truffle 100g
+2024-04.csv,1443,INV003720,3,duplicate,,remove
+2024-04.csv,1475,INV003734,2,product, BHUJIA 150G ,Bhujia 150g
+2024-04.csv,1540,INV003757,1,state,,Uttar Pradesh
+2024-04.csv,1588,INV003775,1,product, MANGO 250ML ,Mango 250ml
+2024-04.csv,1651,INV003801,1,invoice_date,19/04/2024,2024-04-19
+2024-04.csv,1701,INV003817,4,product, TRUFFLE 100G ,Truffle 100g
+2024-04.csv,1781,INV003850,1,state,,Gujarat
+2024-04.csv,1814,INV003863,2,product, COLA 750ML ,Cola 750ml
+2024-04.csv,1845,INV003877,1,duplicate,,remove
+2024-04.csv,1928,INV003909,2,product, ORANGE 200ML ,Orange 200ml
+2024-04.csv,2023,INV003944,2,state,,Kerala
+2024-04.csv,2031,INV003947,3,invoice_date,07/04/2024,2024-04-07
+2024-04.csv,2041,INV003952,1,product, ORANGE 200ML ,Orange 200ml
+2024-04.csv,2154,INV003994,2,product, ALMOND 60G ,Almond 60g
+2024-04.csv,2247,INV004031,4,duplicate,,remove
+2024-04.csv,2265,INV004040,2,state,,Kerala
+2024-04.csv,2268,INV004040,5,product, NOODLES 280G ,Noodles 280g
+2024-04.csv,2381,INV004083,2,product, TEA 500ML ,Tea 500ml
+2024-04.csv,2411,INV004096,1,invoice_date,21/04/2024,2024-04-21
+2024-04.csv,2494,INV004126,2,product, COCOA BITES 50G ,Cocoa bites 50g
+2024-04.csv,2506,INV004133,3,state,,West Bengal
+2024-04.csv,2607,INV004172,1,product, LIME 300ML ,Lime 300ml
+2024-04.csv,2649,INV004187,1,duplicate,,remove
+2024-04.csv,2721,INV004214,1,product, LIME 300ML ,Lime 300ml
+2024-04.csv,2748,INV004224,1,state,,Gujarat
+2024-04.csv,2791,INV004241,2,invoice_date,25/04/2024,2024-04-25
+2024-04.csv,2834,INV004259,2,product, OATS 1KG ,Oats 1kg
+2024-04.csv,2947,INV004301,2,product, PEANUTS 100G ,Peanuts 100g
+2024-04.csv,2989,INV004316,3,state,,Delhi
+2024-04.csv,3051,INV004339,2,duplicate,,remove
+2024-04.csv,3061,INV004343,1,product, NOODLES 280G ,Noodles 280g
+2024-04.csv,3171,INV004385,1,invoice_date,18/04/2024,2024-04-18
+2024-04.csv,3174,INV004386,1,product, COLA 750ML ,Cola 750ml
+2024-04.csv,3231,INV004410,3,state,,Kerala
+2024-05.csv,28,INV004434,1,product, PEANUTS 100G ,Peanuts 100g
+2024-05.csv,141,INV004478,3,product, MURUKKU 200G ,Murukku 200g
+2024-05.csv,194,INV004498,4,duplicate,,remove
+2024-05.csv,214,INV004506,3,state,,Andhra Pradesh
+2024-05.csv,255,INV004521,3,product, TRUFFLE 100G ,Truffle 100g
+2024-05.csv,292,INV004536,2,invoice_date,20/05/2024,2024-05-20
+2024-05.csv,368,INV004562,4,product, VERMICELLI 400G ,Vermicelli 400g
+2024-05.csv,455,INV004600,2,state,,Karnataka
+2024-05.csv,481,INV004609,3,product, POHA 500G ,Poha 500g
+2024-05.csv,594,INV004650,1,product, LIME 300ML ,Lime 300ml
+2024-05.csv,596,INV004650,2,duplicate,,remove
+2024-05.csv,672,INV004679,2,invoice_date,07/05/2024,2024-05-07
+2024-05.csv,697,INV004688,1,state,,Puducherry
+2024-05.csv,708,INV004691,4,product, MURUKKU 200G ,Murukku 200g
+2024-05.csv,821,INV004738,1,product, PEANUTS 100G ,Peanuts 100g
+2024-05.csv,934,INV004782,2,product, COLA 750ML ,Cola 750ml
+2024-05.csv,938,INV004783,1,state,,Uttar Pradesh
+2024-05.csv,998,INV004804,3,duplicate,,remove
+2024-05.csv,1048,INV004826,1,product, MIXTURE 200G ,Mixture 200g
+2024-05.csv,1052,INV004828,1,invoice_date,01/05/2024,2024-05-01
+2024-05.csv,1161,INV004869,1,product, ORANGE 200ML ,Orange 200ml
+2024-05.csv,1180,INV004875,3,state,,West Bengal
+2024-05.csv,1274,INV004911,4,product, DARK BAR 80G ,Dark bar 80g
+2024-05.csv,1387,INV004948,2,product, MURUKKU 200G ,Murukku 200g
+2024-05.csv,1400,INV004952,3,duplicate,,remove
+2024-05.csv,1422,INV004960,3,state,,Andhra Pradesh
+2024-05.csv,1432,INV004965,1,invoice_date,19/05/2024,2024-05-19
+2024-05.csv,1501,INV004994,2,product, PUFFS 40G ,Puffs 40g
+2024-05.csv,1614,INV005037,2,product, POHA 500G ,Poha 500g
+2024-05.csv,1663,INV005054,3,state,,Maharashtra
+2024-05.csv,1727,INV005075,1,product, MILK BAR 40G ,Milk bar 40g
+2024-05.csv,1802,INV005102,3,duplicate,,remove
+2024-05.csv,1812,INV005105,2,invoice_date,11/05/2024,2024-05-11
+2024-05.csv,1841,INV005116,1,product, PUFFS 40G ,Puffs 40g
+2024-05.csv,1905,INV005139,1,state,,West Bengal
+2024-05.csv,1954,INV005156,2,product, DARK BAR 80G ,Dark bar 80g
+2024-05.csv,2067,INV005200,5,product, CEREAL 300G ,Cereal 300g
+2024-05.csv,2146,INV005232,2,state,,Tamil Nadu
+2024-05.csv,2180,INV005243,3,product, BHUJIA 150G ,Bhujia 150g
+2024-05.csv,2191,INV005247,3,invoice_date,08/05/2024,2024-05-08
+2024-05.csv,2204,INV005252,1,duplicate,,remove
+2024-05.csv,2294,INV005287,2,product, TRUFFLE 100G ,Truffle 100g
+2024-05.csv,2388,INV005323,4,state,,Rajasthan
+2024-05.csv,2407,INV005329,4,product, MURUKKU 200G ,Murukku 200g
+2024-05.csv,2520,INV005370,1,product, PUFFS 40G ,Puffs 40g
+2024-05.csv,2571,INV005385,3,invoice_date,25/05/2024,2024-05-25
+2024-05.csv,2606,INV005399,3,duplicate,,remove
+2024-05.csv,2630,INV005408,1,state,,Madhya Pradesh
+2024-05.csv,2634,INV005409,3,product, ALMOND 60G ,Almond 60g
+2024-05.csv,2747,INV005451,1,product, LIME 300ML ,Lime 300ml
+2024-05.csv,2860,INV005495,2,product, ORANGE 200ML ,Orange 200ml
+2024-05.csv,2871,INV005500,1,state,,Chandigarh
+2024-05.csv,2951,INV005528,1,invoice_date,13/05/2024,2024-05-13
+2024-05.csv,2973,INV005536,3,product, BHUJIA 150G ,Bhujia 150g
+2024-05.csv,3008,INV005550,3,duplicate,,remove
+2024-05.csv,3087,INV005579,1,product, ORANGE 200ML ,Orange 200ml
+2024-05.csv,3113,INV005588,2,state,,Chandigarh
+2024-05.csv,3200,INV005619,1,product, BHUJIA 150G ,Bhujia 150g
+2024-05.csv,3313,INV005660,2,product, COLA 750ML ,Cola 750ml
+2024-05.csv,3331,INV005668,2,invoice_date,19/05/2024,2024-05-19
+2024-05.csv,3354,INV005676,1,state,,Chandigarh
+2024-05.csv,3410,INV005697,1,duplicate,,remove
+2024-05.csv,3427,INV005703,1,product, LIME 300ML ,Lime 300ml
+2024-05.csv,3540,INV005751,1,product, LIME 300ML ,Lime 300ml
+2024-06.csv,29,INV005771,5,state,,Gujarat
+2024-06.csv,86,INV005790,1,product, COLA 750ML ,Cola 750ml
+2024-06.csv,144,INV005810,3,invoice_date,30/06/2024,2024-06-30
+2024-06.csv,199,INV005828,2,product, BHUJIA 150G ,Bhujia 150g
+2024-06.csv,245,INV005844,3,duplicate,,remove
+2024-06.csv,271,INV005854,2,state,,West Bengal
+2024-06.csv,313,INV005871,2,product, BHUJIA 150G ,Bhujia 150g
+2024-06.csv,426,INV005911,2,product, WAFER 25G ,Wafer 25g
+2024-06.csv,512,INV005945,1,state,,Delhi
+2024-06.csv,524,INV005949,3,invoice_date,19/06/2024,2024-06-19
+2024-06.csv,539,INV005953,4,product, ALMOND 60G ,Almond 60g
+2024-06.csv,647,INV005993,1,duplicate,,remove
+2024-06.csv,653,INV005994,4,product, COCOA BITES 50G ,Cocoa bites 50g
+2024-06.csv,754,INV006029,1,state,,Madhya Pradesh
+2024-06.csv,766,INV006032,2,product, COLA 750ML ,Cola 750ml
+2024-06.csv,879,INV006074,3,product, TEA 500ML ,Tea 500ml
+2024-06.csv,904,INV006083,1,invoice_date,09/06/2024,2024-06-09
+2024-06.csv,992,INV006118,3,product, ALMOND 60G ,Almond 60g
+2024-06.csv,995,INV006119,3,state,,Karnataka
+2024-06.csv,1049,INV006140,2,duplicate,,remove
+2024-06.csv,1106,INV006160,2,product, CHIPS 50G ,Chips 50g
+2024-06.csv,1219,INV006200,2,product, MIXTURE 200G ,Mixture 200g
+2024-06.csv,1237,INV006206,2,state,,Chandigarh
+2024-06.csv,1284,INV006222,1,invoice_date,02/06/2024,2024-06-02
+2024-06.csv,1332,INV006238,1,product, LIME 300ML ,Lime 300ml
+2024-06.csv,1445,INV006278,1,product, PUFFS 40G ,Puffs 40g
+2024-06.csv,1451,INV006279,4,duplicate,,remove
+2024-06.csv,1479,INV006288,2,state,,Rajasthan
+2024-06.csv,1559,INV006314,3,product, CEREAL 300G ,Cereal 300g
+2024-06.csv,1664,INV006354,1,invoice_date,14/06/2024,2024-06-14
+2024-06.csv,1672,INV006357,2,product, WAFER 25G ,Wafer 25g
+2024-06.csv,1720,INV006376,1,state,,Rajasthan
+2024-06.csv,1785,INV006401,2,product, ORANGE 200ML ,Orange 200ml
+2024-06.csv,1853,INV006423,1,duplicate,,remove
+2024-06.csv,1899,INV006442,2,product, OATS 1KG ,Oats 1kg
+2024-06.csv,1962,INV006464,3,state,,Rajasthan
+2024-06.csv,2012,INV006480,1,product, LIME 300ML ,Lime 300ml
+2024-06.csv,2044,INV006491,1,invoice_date,15/06/2024,2024-06-15
+2024-06.csv,2125,INV006527,1,product, PEANUTS 100G ,Peanuts 100g
+2024-06.csv,2203,INV006556,3,state,,Tamil Nadu
+2024-06.csv,2238,INV006570,1,product, APPLE 1L ,Apple 1L
+2024-06.csv,2255,INV006577,1,duplicate,,remove
+2024-06.csv,2352,INV006612,2,product, COCOA BITES 50G ,Cocoa bites 50g
+2024-06.csv,2424,INV006639,3,invoice_date,23/06/2024,2024-06-23
+2024-06.csv,2445,INV006648,5,state,,Puducherry
+2024-06.csv,2465,INV006654,2,product, COLA 750ML ,Cola 750ml
+2024-06.csv,2578,INV006699,1,product, ORANGE 200ML ,Orange 200ml
+2024-06.csv,2657,INV006728,1,duplicate,,remove
+2024-06.csv,2687,INV006739,2,state,,Uttar Pradesh
+2024-06.csv,2692,INV006740,4,product, NOODLES 280G ,Noodles 280g
+2024-06.csv,2804,INV006782,1,invoice_date,27/06/2024,2024-06-27
+2024-06.csv,2805,INV006782,2,product, CEREAL 300G ,Cereal 300g
+2024-06.csv,2918,INV006825,3,product, MURUKKU 200G ,Murukku 200g
+2024-06.csv,2928,INV006829,3,state,,Telangana
+2024-06.csv,3031,INV006868,1,product, APPLE 1L ,Apple 1L
+2024-06.csv,3059,INV006877,1,duplicate,,remove
+2024-06.csv,3145,INV006908,1,product, LIME 300ML ,Lime 300ml
+2024-06.csv,3170,INV006916,3,state,,Chandigarh
+2024-06.csv,3184,INV006922,1,invoice_date,10/06/2024,2024-06-10
+2024-07.csv,30,INV006947,2,product, ORANGE 200ML ,Orange 200ml
+2024-07.csv,143,INV006988,2,product, MIXTURE 200G ,Mixture 200g
+2024-07.csv,183,INV007003,3,state,,Uttar Pradesh
+2024-07.csv,233,INV007022,1,duplicate,,remove
+2024-07.csv,257,INV007031,1,product, COLA 750ML ,Cola 750ml
+2024-07.csv,336,INV007062,4,invoice_date,30/07/2024,2024-07-30
+2024-07.csv,370,INV007074,3,product, VERMICELLI 400G ,Vermicelli 400g
+2024-07.csv,425,INV007095,1,state,,West Bengal
+2024-07.csv,483,INV007119,2,product, TRUFFLE 100G ,Truffle 100g
+2024-07.csv,596,INV007165,2,product, CHIPS 50G ,Chips 50g
+2024-07.csv,635,INV007178,1,duplicate,,remove
+2024-07.csv,667,INV007190,4,state,,Rajasthan
+2024-07.csv,710,INV007207,1,product, CHIPS 50G ,Chips 50g
+2024-07.csv,716,INV007210,1,invoice_date,05/07/2024,2024-07-05
+2024-07.csv,823,INV007248,2,product, ORANGE 200ML ,Orange 200ml
+2024-07.csv,908,INV007277,2,state,,Uttar Pradesh
+2024-07.csv,936,INV007285,2,product, CEREAL 300G ,Cereal 300g
+2024-07.csv,1037,INV007322,3,duplicate,,remove
+2024-07.csv,1050,INV007328,1,product, NOODLES 280G ,Noodles 280g
+2024-07.csv,1096,INV007343,1,invoice_date,16/07/2024,2024-07-16
+2024-07.csv,1150,INV007362,4,state,,Madhya Pradesh
+2024-07.csv,1163,INV007369,3,product, COCOA BITES 50G ,Cocoa bites 50g
+2024-07.csv,1276,INV007409,3,product, PUFFS 40G ,Puffs 40g
+2024-07.csv,1389,INV007450,1,product, ORANGE 200ML ,Orange 200ml
+2024-07.csv,1391,INV007451,1,state,,Rajasthan
+2024-07.csv,1439,INV007467,4,duplicate,,remove
+2024-07.csv,1476,INV007483,1,invoice_date,11/07/2024,2024-07-11
+2024-07.csv,1503,INV007495,1,product, MANGO 250ML ,Mango 250ml
+2024-07.csv,1616,INV007537,1,product, MANGO 250ML ,Mango 250ml
+2024-07.csv,1633,INV007541,3,state,,Delhi
+2024-07.csv,1729,INV007577,1,product, APPLE 1L ,Apple 1L
+2024-07.csv,1841,INV007618,2,duplicate,,remove
+2024-07.csv,1843,INV007619,1,product, MIXTURE 200G ,Mixture 200g
+2024-07.csv,1856,INV007622,3,invoice_date,28/07/2024,2024-07-28
+2024-07.csv,1875,INV007629,2,state,,Chandigarh
+2024-07.csv,1956,INV007661,1,product, DARK BAR 80G ,Dark bar 80g
+2024-07.csv,2069,INV007709,1,product, TEA 500ML ,Tea 500ml
+2024-07.csv,2116,INV007724,5,state,,Puducherry
+2024-07.csv,2182,INV007749,2,product, NOODLES 280G ,Noodles 280g
+2024-07.csv,2235,INV007770,2,invoice_date,21/07/2024,2024-07-21
+2024-07.csv,2243,INV007772,4,duplicate,,remove
+2024-07.csv,2296,INV007792,2,product, PEANUTS 100G ,Peanuts 100g
+2024-07.csv,2358,INV007816,5,state,,West Bengal
+2024-07.csv,2409,INV007835,1,product, BHUJIA 150G ,Bhujia 150g
+2024-07.csv,2522,INV007875,2,product, COCOA BITES 50G ,Cocoa bites 50g
+2024-07.csv,2599,INV007906,4,state,,Madhya Pradesh
+2024-07.csv,2615,INV007912,1,invoice_date,08/07/2024,2024-07-08
+2024-07.csv,2635,INV007919,2,product, POHA 500G ,Poha 500g
+2024-07.csv,2645,INV007922,1,duplicate,,remove
+2024-07.csv,2749,INV007958,4,product, OATS 1KG ,Oats 1kg
+2024-07.csv,2841,INV007990,4,state,,Kerala
+2024-07.csv,2862,INV007998,2,product, DARK BAR 80G ,Dark bar 80g
+2024-08.csv,54,INV008042,1,product, COLA 750ML ,Cola 750ml
+2024-08.csv,74,INV008048,4,invoice_date,18/08/2024,2024-08-18
+2024-08.csv,126,INV008068,2,duplicate,,remove
+2024-08.csv,162,INV008082,3,state,,Madhya Pradesh
+2024-08.csv,168,INV008084,3,product, WAFER 25G ,Wafer 25g
+2024-08.csv,281,INV008127,2,product, BHUJIA 150G ,Bhujia 150g
+2024-08.csv,394,INV008172,3,product, NOODLES 280G ,Noodles 280g
+2024-08.csv,403,INV008175,1,state,,Uttar Pradesh
+2024-08.csv,454,INV008194,2,invoice_date,05/08/2024,2024-08-05
+2024-08.csv,507,INV008215,3,product, POHA 500G ,Poha 500g
+2024-08.csv,528,INV008223,4,duplicate,,remove
+2024-08.csv,621,INV008256,1,product, COLA 750ML ,Cola 750ml
+2024-08.csv,645,INV008264,1,state,,Tamil Nadu
+2024-08.csv,734,INV008297,2,product, ORANGE 200ML ,Orange 200ml
+2024-08.csv,834,INV008332,1,invoice_date,22/08/2024,2024-08-22
+2024-08.csv,847,INV008336,3,product, DARK BAR 80G ,Dark bar 80g
+2024-08.csv,886,INV008352,3,state,,Rajasthan
+2024-08.csv,930,INV008370,1,duplicate,,remove
+2024-08.csv,961,INV008382,1,product, CHIPS 50G ,Chips 50g
+2024-08.csv,1074,INV008426,3,product, MURUKKU 200G ,Murukku 200g
+2024-08.csv,1128,INV008447,4,state,,Maharashtra
+2024-08.csv,1187,INV008469,3,product, MIXTURE 200G ,Mixture 200g
+2024-08.csv,1214,INV008478,3,invoice_date,01/08/2024,2024-08-01
+2024-08.csv,1300,INV008511,2,product, CHIPS 50G ,Chips 50g
+2024-08.csv,1332,INV008523,1,duplicate,,remove
+2024-08.csv,1370,INV008538,1,state,,Karnataka
+2024-08.csv,1414,INV008554,1,product, LIME 300ML ,Lime 300ml
+2024-08.csv,1527,INV008599,4,product, TRUFFLE 100G ,Truffle 100g
+2024-08.csv,1594,INV008625,5,invoice_date,09/08/2024,2024-08-09
+2024-08.csv,1611,INV008631,2,state,,Madhya Pradesh
+2024-08.csv,1640,INV008644,1,product, ORANGE 200ML ,Orange 200ml
+2024-08.csv,1734,INV008677,4,duplicate,,remove
+2024-08.csv,1754,INV008686,4,product, WAFER 25G ,Wafer 25g
+2024-08.csv,1853,INV008725,2,state,,Maharashtra
+2024-08.csv,1867,INV008731,2,product, MURUKKU 200G ,Murukku 200g
+2024-08.csv,1974,INV008772,3,invoice_date,02/08/2024,2024-08-02
+2024-08.csv,1980,INV008774,1,product, MIXTURE 200G ,Mixture 200g
+2024-08.csv,2093,INV008815,3,product, TRUFFLE 100G ,Truffle 100g
+2024-08.csv,2094,INV008815,4,state,,Chandigarh
+2024-08.csv,2136,INV008829,2,duplicate,,remove
+2024-08.csv,2207,INV008855,3,product, OATS 1KG ,Oats 1kg
+2024-08.csv,2320,INV008895,1,product, BHUJIA 150G ,Bhujia 150g
+2024-08.csv,2336,INV008900,1,state,,Puducherry
+2024-08.csv,2354,INV008906,1,invoice_date,15/08/2024,2024-08-15
+2024-08.csv,2433,INV008932,4,product, OATS 1KG ,Oats 1kg
+2024-08.csv,2538,INV008971,1,duplicate,,remove
+2024-08.csv,2547,INV008973,3,product, OATS 1KG ,Oats 1kg
+2024-08.csv,2578,INV008983,2,state,,Telangana
+2024-08.csv,2660,INV009010,2,product, MURUKKU 200G ,Murukku 200g
+2024-08.csv,2734,INV009034,1,invoice_date,13/08/2024,2024-08-13
+2024-08.csv,2773,INV009048,2,product, LIME 300ML ,Lime 300ml
+2024-08.csv,2819,INV009064,3,state,,Puducherry
+2024-08.csv,2886,INV009090,2,product, MIXTURE 200G ,Mixture 200g
+2024-08.csv,2940,INV009110,2,duplicate,,remove
+2024-08.csv,3000,INV009132,3,product, PASTA 500G ,Pasta 500g
+2024-09.csv,17,INV009156,1,state,,Gujarat
+2024-09.csv,69,INV009173,4,product, CEREAL 300G ,Cereal 300g
+2024-09.csv,70,INV009174,1,invoice_date,25/09/2024,2024-09-25
+2024-09.csv,182,INV009215,3,product, CEREAL 300G ,Cereal 300g
+2024-09.csv,258,INV009245,2,state,,Rajasthan
+2024-09.csv,295,INV009259,1,product, COLA 750ML ,Cola 750ml
+2024-09.csv,298,INV009259,3,duplicate,,remove
+2024-09.csv,409,INV009297,1,product, MANGO 250ML ,Mango 250ml
+2024-09.csv,450,INV009312,1,invoice_date,22/09/2024,2024-09-22
+2024-09.csv,500,INV009329,2,state,,Tamil Nadu
+2024-09.csv,522,INV009337,3,product, WAFER 25G ,Wafer 25g
+2024-09.csv,635,INV009378,2,product, VERMICELLI 400G ,Vermicelli 400g
+2024-09.csv,700,INV009402,1,duplicate,,remove
+2024-09.csv,742,INV009417,1,state,,Telangana
+2024-09.csv,749,INV009420,1,product, TEA 500ML ,Tea 500ml
+2024-09.csv,830,INV009450,1,invoice_date,03/09/2024,2024-09-03
+2024-09.csv,862,INV009459,4,product, POHA 500G ,Poha 500g
+2024-09.csv,975,INV009498,1,product, PEANUTS 100G ,Peanuts 100g
+2024-09.csv,983,INV009501,2,state,,Uttar Pradesh
+2024-09.csv,1088,INV009539,2,product, TEA 500ML ,Tea 500ml
+2024-09.csv,1102,INV009544,1,duplicate,,remove
+2024-09.csv,1202,INV009582,2,product, APPLE 1L ,Apple 1L
+2024-09.csv,1210,INV009584,3,invoice_date,03/09/2024,2024-09-03
+2024-09.csv,1225,INV009591,1,state,,West Bengal
+2024-09.csv,1315,INV009620,2,product, BHUJIA 150G ,Bhujia 150g
+2024-09.csv,1428,INV009663,1,product, LIME 300ML ,Lime 300ml
+2024-09.csv,1466,INV009676,1,state,,Tamil Nadu
+2024-09.csv,1504,INV009690,1,duplicate,,remove
+2024-09.csv,1542,INV009707,2,product, POHA 500G ,Poha 500g
+2024-09.csv,1590,INV009723,2,invoice_date,27/09/2024,2024-09-27
+2024-09.csv,1655,INV009749,4,product, MILK BAR 40G ,Milk bar 40g
+2024-09.csv,1708,INV009768,1,state,,Puducherry
+2024-09.csv,1768,INV009790,3,product, OATS 1KG ,Oats 1kg
+2024-09.csv,1881,INV009829,3,product, BHUJIA 150G ,Bhujia 150g
+2024-09.csv,1906,INV009839,1,duplicate,,remove
+2024-09.csv,1950,INV009855,2,state,,Tamil Nadu
+2024-09.csv,1970,INV009863,3,invoice_date,01/09/2024,2024-09-01
+2024-09.csv,1995,INV009872,1,product, PEANUTS 100G ,Peanuts 100g
+2024-09.csv,2108,INV009916,1,product, MIXTURE 200G ,Mixture 200g
+2024-09.csv,2191,INV009942,1,state,,Delhi
+2024-09.csv,2221,INV009953,1,product, MIXTURE 200G ,Mixture 200g
+2024-09.csv,2308,INV009984,2,duplicate,,remove
+2024-09.csv,2335,INV009995,2,product, MILK BAR 40G ,Milk bar 40g
+2024-09.csv,2350,INV010001,3,invoice_date,10/09/2024,2024-09-10
+2024-09.csv,2433,INV010031,2,state,,Tamil Nadu
+2024-09.csv,2448,INV010037,2,product, ALMOND 60G ,Almond 60g
+2024-09.csv,2561,INV010079,4,product, DARK BAR 80G ,Dark bar 80g
+2024-09.csv,2674,INV010121,2,product, POHA 500G ,Poha 500g
+2024-09.csv,2674,INV010121,2,state,,Delhi
+2024-09.csv,2710,INV010135,1,duplicate,,remove
+2024-09.csv,2730,INV010143,3,invoice_date,08/09/2024,2024-09-08
+2024-09.csv,2788,INV010166,1,product, APPLE 1L ,Apple 1L
+2024-09.csv,2901,INV010203,1,product, MILK BAR 40G ,Milk bar 40g
+2024-09.csv,2916,INV010207,2,state,,Uttar Pradesh
+2024-09.csv,3014,INV010243,2,product, TRUFFLE 100G ,Truffle 100g
+2024-09.csv,3109,INV010280,1,invoice_date,30/09/2024,2024-09-30
+2024-09.csv,3112,INV010281,2,duplicate,,remove
+2024-09.csv,3128,INV010286,4,product, OATS 1KG ,Oats 1kg
+2024-09.csv,3158,INV010297,4,state,,Tamil Nadu
+2024-10.csv,43,INV010325,1,product, CHIPS 50G ,Chips 50g
+2024-10.csv,156,INV010364,2,product, MILK BAR 40G ,Milk bar 40g
+2024-10.csv,201,INV010381,2,state,,Delhi
+2024-10.csv,269,INV010406,2,product, COLA 750ML ,Cola 750ml
+2024-10.csv,291,INV010413,3,invoice_date,06/10/2024,2024-10-06
+2024-10.csv,316,INV010424,2,duplicate,,remove
+2024-10.csv,383,INV010446,1,product, MANGO 250ML ,Mango 250ml
+2024-10.csv,443,INV010470,2,state,,Maharashtra
+2024-10.csv,496,INV010492,1,product, PEANUTS 100G ,Peanuts 100g
+2024-10.csv,609,INV010530,3,product, OATS 1KG ,Oats 1kg
+2024-10.csv,671,INV010555,4,invoice_date,25/10/2024,2024-10-25
+2024-10.csv,684,INV010561,3,state,,Kerala
+2024-10.csv,718,INV010575,2,duplicate,,remove
+2024-10.csv,723,INV010577,2,product, MIXTURE 200G ,Mixture 200g
+2024-10.csv,836,INV010621,2,product, CHIPS 50G ,Chips 50g
+2024-10.csv,926,INV010657,3,state,,Uttar Pradesh
+2024-10.csv,949,INV010665,3,product, COCOA BITES 50G ,Cocoa bites 50g
+2024-10.csv,1051,INV010709,2,invoice_date,29/10/2024,2024-10-29
+2024-10.csv,1062,INV010712,3,product, MILK BAR 40G ,Milk bar 40g
+2024-10.csv,1120,INV010733,2,duplicate,,remove
+2024-10.csv,1168,INV010752,3,state,,Telangana
+2024-10.csv,1176,INV010754,4,product, VERMICELLI 400G ,Vermicelli 400g
+2024-10.csv,1289,INV010794,1,product, TEA 500ML ,Tea 500ml
+2024-10.csv,1402,INV010838,2,product, DARK BAR 80G ,Dark bar 80g
+2024-10.csv,1409,INV010840,1,state,,Tamil Nadu
+2024-10.csv,1431,INV010847,3,invoice_date,12/10/2024,2024-10-12
+2024-10.csv,1515,INV010882,2,product, OATS 1KG ,Oats 1kg
+2024-10.csv,1522,INV010884,3,duplicate,,remove
+2024-10.csv,1629,INV010923,3,product, COCOA BITES 50G ,Cocoa bites 50g
+2024-10.csv,1651,INV010931,2,state,,Maharashtra
+2024-10.csv,1742,INV010962,1,product, VERMICELLI 400G ,Vermicelli 400g
+2024-10.csv,1811,INV010983,1,invoice_date,26/10/2024,2024-10-26
+2024-10.csv,1855,INV010997,4,product, OATS 1KG ,Oats 1kg
+2024-10.csv,1892,INV011012,1,state,,Tamil Nadu
+2024-10.csv,1924,INV011026,1,duplicate,,remove
+2024-10.csv,1969,INV011042,2,product, ALMOND 60G ,Almond 60g
+2024-10.csv,2082,INV011088,2,product, TEA 500ML ,Tea 500ml
+2024-10.csv,2134,INV011107,3,state,,Telangana
+2024-10.csv,2191,INV011128,2,invoice_date,15/10/2024,2024-10-15
+2024-10.csv,2195,INV011130,1,product, PEANUTS 100G ,Peanuts 100g
+2024-10.csv,2308,INV011174,3,product, MIXTURE 200G ,Mixture 200g
+2024-10.csv,2326,INV011182,1,duplicate,,remove
+2024-10.csv,2376,INV011198,2,state,,Maharashtra
+2024-10.csv,2422,INV011214,1,product, COCOA BITES 50G ,Cocoa bites 50g
+2024-10.csv,2535,INV011257,1,product, APPLE 1L ,Apple 1L
+2024-10.csv,2571,INV011271,3,invoice_date,10/10/2024,2024-10-10
+2024-10.csv,2617,INV011287,2,state,,Puducherry
+2024-10.csv,2648,INV011297,1,product, TEA 500ML ,Tea 500ml
+2024-10.csv,2728,INV011324,1,duplicate,,remove
+2024-10.csv,2762,INV011338,1,product, CHIPS 50G ,Chips 50g
+2024-10.csv,2859,INV011374,1,state,,West Bengal
+2024-10.csv,2875,INV011381,1,product, VERMICELLI 400G ,Vermicelli 400g
+2024-10.csv,2951,INV011409,3,invoice_date,30/10/2024,2024-10-30
+2024-10.csv,2988,INV011423,1,product, COLA 750ML ,Cola 750ml
+2024-10.csv,3100,INV011468,1,state,,Tamil Nadu
+2024-10.csv,3101,INV011468,2,product, ALMOND 60G ,Almond 60g
+2024-10.csv,3130,INV011480,1,duplicate,,remove
+2024-10.csv,3215,INV011511,1,product, COLA 750ML ,Cola 750ml
+2024-10.csv,3328,INV011553,2,product, MILK BAR 40G ,Milk bar 40g
+2024-10.csv,3331,INV011554,1,invoice_date,09/10/2024,2024-10-09
+2024-10.csv,3342,INV011557,3,state,,Tamil Nadu
+2024-10.csv,3441,INV011597,1,product, LIME 300ML ,Lime 300ml
+2024-10.csv,3532,INV011631,1,duplicate,,remove
+2024-10.csv,3555,INV011638,1,product, LIME 300ML ,Lime 300ml
+2024-10.csv,3584,INV011648,2,state,,Gujarat
+2024-11.csv,9,INV011682,1,product, ORANGE 200ML ,Orange 200ml
+2024-11.csv,52,INV011698,1,invoice_date,19/11/2024,2024-11-19
+2024-11.csv,122,INV011721,2,product, MILK BAR 40G ,Milk bar 40g
+2024-11.csv,166,INV011736,3,state,,Kerala
+2024-11.csv,235,INV011760,4,product, CEREAL 300G ,Cereal 300g
+2024-11.csv,275,INV011777,2,duplicate,,remove
+2024-11.csv,349,INV011804,2,product, PEANUTS 100G ,Peanuts 100g
+2024-11.csv,408,INV011825,3,state,,West Bengal
+2024-11.csv,432,INV011837,1,invoice_date,07/11/2024,2024-11-07
+2024-11.csv,462,INV011848,3,product, PASTA 500G ,Pasta 500g
+2024-11.csv,575,INV011893,1,product, APPLE 1L ,Apple 1L
+2024-11.csv,649,INV011921,5,state,,Telangana
+2024-11.csv,677,INV011931,1,duplicate,,remove
+2024-11.csv,689,INV011936,1,product, TEA 500ML ,Tea 500ml
+2024-11.csv,802,INV011977,3,product, MILK BAR 40G ,Milk bar 40g
+2024-11.csv,812,INV011980,3,invoice_date,08/11/2024,2024-11-08
+2024-11.csv,891,INV012012,3,state,,Rajasthan
+2024-11.csv,915,INV012018,4,product, DARK BAR 80G ,Dark bar 80g
+2024-11.csv,1028,INV012058,2,product, BHUJIA 150G ,Bhujia 150g
+2024-11.csv,1079,INV012075,1,duplicate,,remove
+2024-11.csv,1133,INV012097,1,state,,Rajasthan
+2024-11.csv,1142,INV012099,3,product, DARK BAR 80G ,Dark bar 80g
+2024-11.csv,1192,INV012118,1,invoice_date,23/11/2024,2024-11-23
+2024-11.csv,1255,INV012142,3,product, MURUKKU 200G ,Murukku 200g
+2024-11.csv,1368,INV012182,3,product, PASTA 500G ,Pasta 500g
+2024-11.csv,1374,INV012184,5,state,,Kerala
+2024-11.csv,1481,INV012224,1,duplicate,,remove
+2024-11.csv,1482,INV012224,2,product, CEREAL 300G ,Cereal 300g
+2024-11.csv,1572,INV012259,3,invoice_date,01/11/2024,2024-11-01
+2024-11.csv,1595,INV012266,2,product, OATS 1KG ,Oats 1kg
+2024-11.csv,1616,INV012274,2,state,,Rajasthan
+2024-11.csv,1708,INV012309,2,product, CHIPS 50G ,Chips 50g
+2024-11.csv,1821,INV012351,3,product, OATS 1KG ,Oats 1kg
+2024-11.csv,1857,INV012363,5,state,,Gujarat
+2024-11.csv,1883,INV012374,2,duplicate,,remove
+2024-11.csv,1935,INV012392,5,product, POHA 500G ,Poha 500g
+2024-11.csv,1952,INV012398,3,invoice_date,25/11/2024,2024-11-25
+2024-11.csv,2048,INV012433,1,product, MIXTURE 200G ,Mixture 200g
+2024-11.csv,2099,INV012449,3,state,,Madhya Pradesh
+2024-11.csv,2161,INV012472,1,product, PEANUTS 100G ,Peanuts 100g
+2024-11.csv,2274,INV012519,1,product, CHIPS 50G ,Chips 50g
+2024-11.csv,2285,INV012522,3,duplicate,,remove
+2024-11.csv,2332,INV012541,1,invoice_date,19/11/2024,2024-11-19
+2024-11.csv,2341,INV012545,1,state,,Kerala
+2024-11.csv,2388,INV012563,2,product, TRUFFLE 100G ,Truffle 100g
+2024-11.csv,2501,INV012603,1,product, BHUJIA 150G ,Bhujia 150g
+2024-11.csv,2582,INV012630,4,state,,Telangana
+2024-11.csv,2614,INV012642,1,product, PASTA 500G ,Pasta 500g
+2024-11.csv,2687,INV012669,2,duplicate,,remove
+2024-11.csv,2712,INV012679,2,invoice_date,27/11/2024,2024-11-27
+2024-11.csv,2728,INV012684,2,product, ALMOND 60G ,Almond 60g
+2024-11.csv,2824,INV012719,3,state,,Tamil Nadu
+2024-11.csv,2841,INV012728,1,product, CHIPS 50G ,Chips 50g
+2024-11.csv,2954,INV012768,2,product, PEANUTS 100G ,Peanuts 100g
+2024-11.csv,3065,INV012804,4,state,,West Bengal
+2024-11.csv,3067,INV012805,1,product, APPLE 1L ,Apple 1L
+2024-11.csv,3089,INV012814,2,duplicate,,remove
+2024-11.csv,3092,INV012816,1,invoice_date,26/11/2024,2024-11-26
+2024-11.csv,3181,INV012849,1,product, COLA 750ML ,Cola 750ml
+2024-11.csv,3294,INV012885,1,product, ORANGE 200ML ,Orange 200ml
+2024-11.csv,3307,INV012889,3,state,,Andhra Pradesh
+2024-11.csv,3407,INV012928,2,product, ALMOND 60G ,Almond 60g
+2024-12.csv,59,INV012956,2,invoice_date,05/12/2024,2024-12-05
+2024-12.csv,79,INV012963,3,duplicate,,remove
+2024-12.csv,109,INV012973,1,product, ORANGE 200ML ,Orange 200ml
+2024-12.csv,137,INV012983,3,state,,Puducherry
+2024-12.csv,222,INV013013,1,product, MILK BAR 40G ,Milk bar 40g
+2024-12.csv,335,INV013052,3,product, ORANGE 200ML ,Orange 200ml
+2024-12.csv,378,INV013069,3,state,,Madhya Pradesh
+2024-12.csv,439,INV013093,4,invoice_date,19/12/2024,2024-12-19
+2024-12.csv,448,INV013096,4,product, BHUJIA 150G ,Bhujia 150g
+2024-12.csv,481,INV013109,1,duplicate,,remove
+2024-12.csv,562,INV013135,2,product, BHUJIA 150G ,Bhujia 150g
+2024-12.csv,620,INV013155,2,state,,Kerala
+2024-12.csv,675,INV013174,1,product, ORANGE 200ML ,Orange 200ml
+2024-12.csv,788,INV013217,1,product, ORANGE 200ML ,Orange 200ml
+2024-12.csv,819,INV013231,2,invoice_date,16/12/2024,2024-12-16
+2024-12.csv,861,INV013244,2,state,,West Bengal
+2024-12.csv,883,INV013254,2,duplicate,,remove
+2024-12.csv,902,INV013261,4,product, PASTA 500G ,Pasta 500g
+2024-12.csv,1015,INV013301,2,product, PASTA 500G ,Pasta 500g
+2024-12.csv,1103,INV013336,2,state,,Gujarat
+2024-12.csv,1128,INV013345,1,product, ORANGE 200ML ,Orange 200ml
+2024-12.csv,1199,INV013373,2,invoice_date,31/12/2024,2024-12-31
+2024-12.csv,1241,INV013390,1,product, TEA 500ML ,Tea 500ml
+2024-12.csv,1285,INV013403,2,duplicate,,remove
+2024-12.csv,1345,INV013422,2,state,,Telangana
+2024-12.csv,1355,INV013425,3,product, VERMICELLI 400G ,Vermicelli 400g
+2024-12.csv,1468,INV013471,2,product, PEANUTS 100G ,Peanuts 100g
+2024-12.csv,1579,INV013514,2,invoice_date,31/12/2024,2024-12-31
+2024-12.csv,1581,INV013515,1,product, MIXTURE 200G ,Mixture 200g
+2024-12.csv,1586,INV013517,1,state,,Delhi
+2024-12.csv,1687,INV013554,1,duplicate,,remove
+2024-12.csv,1695,INV013557,2,product, MILK BAR 40G ,Milk bar 40g
+2024-12.csv,1808,INV013595,5,product, NOODLES 280G ,Noodles 280g
+2024-12.csv,1828,INV013604,1,state,,Odisha
+2024-12.csv,1921,INV013641,1,product, BHUJIA 150G ,Bhujia 150g
+2024-12.csv,1959,INV013654,2,invoice_date,01/12/2024,2024-12-01
+2024-12.csv,2034,INV013680,1,product, COLA 750ML ,Cola 750ml
+2024-12.csv,2069,INV013695,4,state,,Tamil Nadu
+2024-12.csv,2089,INV013703,2,duplicate,,remove
+2024-12.csv,2148,INV013723,1,product, MANGO 250ML ,Mango 250ml
+2024-12.csv,2261,INV013765,2,product, PUFFS 40G ,Puffs 40g
+2024-12.csv,2311,INV013784,1,state,,Delhi
+2024-12.csv,2339,INV013796,1,invoice_date,03/12/2024,2024-12-03
+2024-12.csv,2374,INV013808,1,product, TEA 500ML ,Tea 500ml
+2024-12.csv,2487,INV013849,2,product, NOODLES 280G ,Noodles 280g
+2024-12.csv,2491,INV013850,2,duplicate,,remove
+2024-12.csv,2553,INV013873,1,state,,Kerala
+2024-12.csv,2601,INV013888,2,product, TRUFFLE 100G ,Truffle 100g
+2024-12.csv,2714,INV013936,2,product, WAFER 25G ,Wafer 25g
+2024-12.csv,2719,INV013938,1,invoice_date,26/12/2024,2024-12-26
+2024-12.csv,2794,INV013968,2,state,,Puducherry
+2024-12.csv,2827,INV013980,1,product, COLA 750ML ,Cola 750ml
+2024-12.csv,2893,INV014002,3,duplicate,,remove
+2024-12.csv,2941,INV014019,4,product, PUFFS 40G ,Puffs 40g
+2024-12.csv,3036,INV014053,2,state,,Tamil Nadu
+2024-12.csv,3054,INV014059,3,product, PASTA 500G ,Pasta 500g
+2024-12.csv,3099,INV014074,2,invoice_date,16/12/2024,2024-12-16
+2024-12.csv,3167,INV014101,1,product, TEA 500ML ,Tea 500ml
+2024-12.csv,3277,INV014148,1,state,,Chandigarh
+2024-12.csv,3280,INV014149,2,product, ORANGE 200ML ,Orange 200ml
+2024-12.csv,3295,INV014153,3,duplicate,,remove
+2024-12.csv,3394,INV014188,1,product, MANGO 250ML ,Mango 250ml
+2025-01.csv,4,INV014220,2,invoice_date,02/01/2025,2025-01-02
+2025-01.csv,32,INV014230,3,product, VERMICELLI 400G ,Vermicelli 400g
+2025-01.csv,44,INV014234,1,state,,Delhi
+2025-01.csv,145,INV014274,3,product, WAFER 25G ,Wafer 25g
+2025-01.csv,222,INV014301,3,duplicate,,remove
+2025-01.csv,259,INV014314,3,product, BHUJIA 150G ,Bhujia 150g
+2025-01.csv,286,INV014323,3,state,,Telangana
+2025-01.csv,372,INV014352,3,product, ORANGE 200ML ,Orange 200ml
+2025-01.csv,384,INV014356,4,invoice_date,01/01/2025,2025-01-01
+2025-01.csv,485,INV014390,4,product, MILK BAR 40G ,Milk bar 40g
+2025-01.csv,527,INV014407,4,state,,Rajasthan
+2025-01.csv,598,INV014431,1,product, MURUKKU 200G ,Murukku 200g
+2025-01.csv,624,INV014439,2,duplicate,,remove
+2025-01.csv,712,INV014470,2,product, WAFER 25G ,Wafer 25g
+2025-01.csv,764,INV014488,4,invoice_date,20/01/2025,2025-01-20
+2025-01.csv,769,INV014489,5,state,,Madhya Pradesh
+2025-01.csv,825,INV014508,1,product, ORANGE 200ML ,Orange 200ml
+2025-01.csv,938,INV014552,2,product, TRUFFLE 100G ,Truffle 100g
+2025-01.csv,1010,INV014580,1,state,,Telangana
+2025-01.csv,1026,INV014586,1,duplicate,,remove
+2025-01.csv,1052,INV014595,3,product, ALMOND 60G ,Almond 60g
+2025-01.csv,1144,INV014634,1,invoice_date,08/01/2025,2025-01-08
+2025-01.csv,1165,INV014643,1,product, MANGO 250ML ,Mango 250ml
+2025-01.csv,1252,INV014671,2,state,,Andhra Pradesh
+2025-01.csv,1278,INV014682,3,product, WAFER 25G ,Wafer 25g
+2025-01.csv,1391,INV014725,2,product, CHIPS 50G ,Chips 50g
+2025-01.csv,1428,INV014738,1,duplicate,,remove
+2025-01.csv,1494,INV014764,2,state,,Madhya Pradesh
+2025-01.csv,1505,INV014768,3,product, DARK BAR 80G ,Dark bar 80g
+2025-01.csv,1524,INV014773,3,invoice_date,21/01/2025,2025-01-21
+2025-01.csv,1618,INV014805,2,product, DARK BAR 80G ,Dark bar 80g
+2025-01.csv,1731,INV014849,3,product, PEANUTS 100G ,Peanuts 100g
+2025-01.csv,1735,INV014851,1,state,,Odisha
+2025-01.csv,1830,INV014886,3,duplicate,,remove
+2025-01.csv,1845,INV014894,1,product, TEA 500ML ,Tea 500ml
+2025-01.csv,1904,INV014915,2,invoice_date,23/01/2025,2025-01-23
+2025-01.csv,1958,INV014936,2,product, MILK BAR 40G ,Milk bar 40g
+2025-01.csv,1977,INV014943,1,state,,Rajasthan
+2025-01.csv,2071,INV014978,2,product, PEANUTS 100G ,Peanuts 100g
+2025-01.csv,2184,INV015020,1,product, APPLE 1L ,Apple 1L
+2025-01.csv,2218,INV015034,5,state,,Rajasthan
+2025-01.csv,2232,INV015041,1,duplicate,,remove
+2025-01.csv,2284,INV015060,1,invoice_date,20/01/2025,2025-01-20
+2025-01.csv,2298,INV015065,3,product, POHA 500G ,Poha 500g
+2025-01.csv,2411,INV015109,1,product, COLA 750ML ,Cola 750ml
+2025-01.csv,2460,INV015127,2,state,,Puducherry
+2025-01.csv,2524,INV015151,2,product, OATS 1KG ,Oats 1kg
+2025-01.csv,2634,INV015195,1,duplicate,,remove
+2025-01.csv,2638,INV015196,2,product, PEANUTS 100G ,Peanuts 100g
+2025-01.csv,2664,INV015204,5,invoice_date,02/01/2025,2025-01-02
+2025-01.csv,2702,INV015219,1,state,,Karnataka
+2025-01.csv,2751,INV015237,1,product, MANGO 250ML ,Mango 250ml
+2025-01.csv,2864,INV015275,2,product, BHUJIA 150G ,Bhujia 150g
+2025-01.csv,2943,INV015304,1,state,,Delhi
+2025-01.csv,2977,INV015320,2,product, DARK BAR 80G ,Dark bar 80g
+2025-01.csv,3036,INV015342,3,duplicate,,remove
+2025-01.csv,3044,INV015345,3,invoice_date,16/01/2025,2025-01-16
+2025-02.csv,41,INV015361,1,product, MIXTURE 200G ,Mixture 200g
+2025-02.csv,135,INV015392,2,state,,Gujarat
+2025-02.csv,154,INV015397,4,product, MILK BAR 40G ,Milk bar 40g
+2025-02.csv,267,INV015440,2,product, TEA 500ML ,Tea 500ml
+2025-02.csv,373,INV015484,1,invoice_date,23/02/2025,2025-02-23
+2025-02.csv,376,INV015485,2,state,,Maharashtra
+2025-02.csv,380,INV015487,1,product, LIME 300ML ,Lime 300ml
+2025-02.csv,388,INV015489,2,duplicate,,remove
+2025-02.csv,494,INV015530,1,product, PUFFS 40G ,Puffs 40g
+2025-02.csv,607,INV015573,2,product, COLA 750ML ,Cola 750ml
+2025-02.csv,618,INV015578,2,state,,Karnataka
+2025-02.csv,720,INV015618,4,product, OATS 1KG ,Oats 1kg
+2025-02.csv,753,INV015632,1,invoice_date,21/02/2025,2025-02-21
+2025-02.csv,790,INV015645,1,duplicate,,remove
+2025-02.csv,834,INV015658,3,product, CEREAL 300G ,Cereal 300g
+2025-02.csv,860,INV015667,1,state,,West Bengal
+2025-02.csv,947,INV015703,3,product, TRUFFLE 100G ,Truffle 100g
+2025-02.csv,1060,INV015748,3,product, COCOA BITES 50G ,Cocoa bites 50g
+2025-02.csv,1101,INV015761,1,state,,West Bengal
+2025-02.csv,1133,INV015771,2,invoice_date,06/02/2025,2025-02-06
+2025-02.csv,1173,INV015787,2,product, ALMOND 60G ,Almond 60g
+2025-02.csv,1192,INV015792,1,duplicate,,remove
+2025-02.csv,1287,INV015827,1,product, LIME 300ML ,Lime 300ml
+2025-02.csv,1343,INV015847,3,state,,Puducherry
+2025-02.csv,1400,INV015868,1,product, PASTA 500G ,Pasta 500g
+2025-02.csv,1513,INV015911,2,product, PUFFS 40G ,Puffs 40g
+2025-02.csv,1513,INV015911,2,invoice_date,14/02/2025,2025-02-14
+2025-02.csv,1584,INV015936,3,state,,Telangana
+2025-02.csv,1594,INV015940,2,duplicate,,remove
+2025-02.csv,1627,INV015954,1,product, MANGO 250ML ,Mango 250ml
+2025-02.csv,1740,INV015996,1,product, CHIPS 50G ,Chips 50g
+2025-02.csv,1826,INV016026,4,state,,Kerala
+2025-02.csv,1853,INV016035,1,product, LIME 300ML ,Lime 300ml
+2025-02.csv,1893,INV016050,1,invoice_date,06/02/2025,2025-02-06
+2025-02.csv,1966,INV016080,3,product, ALMOND 60G ,Almond 60g
+2025-02.csv,1996,INV016091,1,duplicate,,remove
+2025-02.csv,2068,INV016115,1,state,,Puducherry
+2025-02.csv,2080,INV016118,5,product, ALMOND 60G ,Almond 60g
+2025-02.csv,2193,INV016161,1,product, APPLE 1L ,Apple 1L
+2025-02.csv,2273,INV016186,2,invoice_date,28/02/2025,2025-02-28
+2025-02.csv,2306,INV016199,1,product, APPLE 1L ,Apple 1L
+2025-02.csv,2309,INV016200,1,state,,Delhi
+2025-02.csv,2398,INV016229,1,duplicate,,remove
+2025-02.csv,2420,INV016236,2,product, VERMICELLI 400G ,Vermicelli 400g
+2025-02.csv,2533,INV016280,2,product, VERMICELLI 400G ,Vermicelli 400g
+2025-02.csv,2551,INV016288,1,state,,Tamil Nadu
+2025-02.csv,2646,INV016322,1,product, MURUKKU 200G ,Murukku 200g
+2025-02.csv,2653,INV016324,1,invoice_date,25/02/2025,2025-02-25
+2025-02.csv,2759,INV016362,2,product, PUFFS 40G ,Puffs 40g
+2025-02.csv,2792,INV016373,2,state,,Delhi
+2025-02.csv,2800,INV016375,3,duplicate,,remove
+2025-02.csv,2873,INV016401,3,product, COCOA BITES 50G ,Cocoa bites 50g
+2025-03.csv,4,INV016443,3,product, ORANGE 200ML ,Orange 200ml
+2025-03.csv,51,INV016462,2,invoice_date,05/03/2025,2025-03-05
+2025-03.csv,52,INV016462,3,state,,Karnataka
+2025-03.csv,117,INV016489,1,product, CHIPS 50G ,Chips 50g
+2025-03.csv,220,INV016527,1,duplicate,,remove
+2025-03.csv,231,INV016532,1,product, MANGO 250ML ,Mango 250ml
+2025-03.csv,294,INV016555,2,state,,Tamil Nadu
+2025-03.csv,344,INV016572,4,product, CEREAL 300G ,Cereal 300g
+2025-03.csv,431,INV016604,2,invoice_date,25/03/2025,2025-03-25
+2025-03.csv,457,INV016615,1,product, MANGO 250ML ,Mango 250ml
+2025-03.csv,535,INV016645,2,state,,Kerala
+2025-03.csv,570,INV016660,2,product, TEA 500ML ,Tea 500ml
+2025-03.csv,622,INV016680,1,duplicate,,remove
+2025-03.csv,684,INV016702,4,product, NOODLES 280G ,Noodles 280g
+2025-03.csv,777,INV016735,3,state,,Madhya Pradesh
+2025-03.csv,797,INV016743,2,product, PUFFS 40G ,Puffs 40g
+2025-03.csv,811,INV016748,1,invoice_date,07/03/2025,2025-03-07
+2025-03.csv,910,INV016781,1,product, POHA 500G ,Poha 500g
+2025-03.csv,1018,INV016821,4,state,,West Bengal
+2025-03.csv,1023,INV016822,4,product, ALMOND 60G ,Almond 60g
+2025-03.csv,1024,INV016822,4,duplicate,,remove
+2025-03.csv,1137,INV016861,5,product, VERMICELLI 400G ,Vermicelli 400g
+2025-03.csv,1191,INV016881,3,invoice_date,12/03/2025,2025-03-12
+2025-03.csv,1250,INV016903,1,product, ORANGE 200ML ,Orange 200ml
+2025-03.csv,1260,INV016906,1,state,,Uttar Pradesh
+2025-03.csv,1363,INV016941,3,product, MURUKKU 200G ,Murukku 200g
+2025-03.csv,1426,INV016963,1,duplicate,,remove
+2025-03.csv,1477,INV016981,2,product, TEA 500ML ,Tea 500ml
+2025-03.csv,1502,INV016991,1,state,,West Bengal
+2025-03.csv,1571,INV017015,1,invoice_date,10/03/2025,2025-03-10
+2025-03.csv,1590,INV017022,1,product, CHIPS 50G ,Chips 50g
+2025-03.csv,1703,INV017065,3,product, MIXTURE 200G ,Mixture 200g
+2025-03.csv,1743,INV017080,2,state,,Madhya Pradesh
+2025-03.csv,1816,INV017106,1,product, ALMOND 60G ,Almond 60g
+2025-03.csv,1828,INV017109,3,duplicate,,remove
+2025-03.csv,1930,INV017149,2,product, VERMICELLI 400G ,Vermicelli 400g
+2025-03.csv,1951,INV017158,1,invoice_date,05/03/2025,2025-03-05
+2025-03.csv,1985,INV017173,3,state,,Tamil Nadu
+2025-03.csv,2043,INV017193,5,product, VERMICELLI 400G ,Vermicelli 400g
+2025-03.csv,2156,INV017232,1,product, PEANUTS 100G ,Peanuts 100g
+2025-03.csv,2226,INV017257,4,state,,Karnataka
+2025-03.csv,2230,INV017259,1,duplicate,,remove
+2025-03.csv,2270,INV017275,2,product, PUFFS 40G ,Puffs 40g
+2025-03.csv,2331,INV017297,1,invoice_date,12/03/2025,2025-03-12
+2025-03.csv,2383,INV017316,1,product, MANGO 250ML ,Mango 250ml
+2025-03.csv,2468,INV017348,2,state,,Delhi
+2025-03.csv,2496,INV017358,1,product, COLA 750ML ,Cola 750ml
+2025-03.csv,2609,INV017404,3,product, ALMOND 60G ,Almond 60g
+2025-03.csv,2632,INV017413,2,duplicate,,remove
+2025-03.csv,2710,INV017441,4,state,,Gujarat
+2025-03.csv,2711,INV017442,1,invoice_date,12/03/2025,2025-03-12
+2025-03.csv,2723,INV017448,1,product, COLA 750ML ,Cola 750ml
+2025-03.csv,2836,INV017493,1,product, ALMOND 60G ,Almond 60g
+2025-03.csv,2949,INV017534,1,product, APPLE 1L ,Apple 1L
+2025-03.csv,2951,INV017534,3,state,,Madhya Pradesh
+2025-03.csv,3034,INV017564,2,duplicate,,remove
+2025-03.csv,3063,INV017577,2,product, BHUJIA 150G ,Bhujia 150g
+2025-03.csv,3091,INV017586,4,invoice_date,12/03/2025,2025-03-12
+2025-03.csv,3176,INV017619,3,product, BHUJIA 150G ,Bhujia 150g
+2025-03.csv,3193,INV017624,3,state,,Rajasthan
+2025-03.csv,3289,INV017658,3,product, ORANGE 200ML ,Orange 200ml
+2025-04.csv,51,INV017702,1,product, TEA 500ML ,Tea 500ml
+2025-04.csv,83,INV017713,2,state,,Tamil Nadu
+2025-04.csv,85,INV017713,3,duplicate,,remove
+2025-04.csv,120,INV017726,1,invoice_date,19/04/2025,2025-04-19
+2025-04.csv,165,INV017744,1,product, NOODLES 280G ,Noodles 280g
+2025-04.csv,278,INV017787,3,product, MURUKKU 200G ,Murukku 200g
+2025-04.csv,325,INV017805,2,state,,Madhya Pradesh
+2025-04.csv,391,INV017830,2,product, COLA 750ML ,Cola 750ml
+2025-04.csv,487,INV017864,1,duplicate,,remove
+2025-04.csv,500,INV017868,2,invoice_date,17/04/2025,2025-04-17
+2025-04.csv,505,INV017869,5,product, WAFER 25G ,Wafer 25g
+2025-04.csv,567,INV017895,2,state,,Rajasthan
+2025-04.csv,618,INV017915,4,product, POHA 500G ,Poha 500g
+2025-04.csv,731,INV017954,3,product, VERMICELLI 400G ,Vermicelli 400g
+2025-04.csv,808,INV017983,2,state,,Madhya Pradesh
+2025-04.csv,844,INV017995,2,product, NOODLES 280G ,Noodles 280g
+2025-04.csv,879,INV018007,2,invoice_date,20/04/2025,2025-04-20
+2025-04.csv,889,INV018010,2,duplicate,,remove
+2025-04.csv,958,INV018036,3,product, WAFER 25G ,Wafer 25g
+2025-04.csv,1050,INV018068,1,state,,Andhra Pradesh
+2025-04.csv,1071,INV018074,3,product, PEANUTS 100G ,Peanuts 100g
+2025-04.csv,1184,INV018118,1,product, LIME 300ML ,Lime 300ml
+2025-04.csv,1259,INV018146,1,invoice_date,15/04/2025,2025-04-15
+2025-04.csv,1291,INV018155,3,duplicate,,remove
+2025-04.csv,1292,INV018156,1,state,,Rajasthan
+2025-04.csv,1298,INV018157,4,product, VERMICELLI 400G ,Vermicelli 400g
+2025-04.csv,1411,INV018204,1,product, PEANUTS 100G ,Peanuts 100g
+2025-04.csv,1524,INV018249,2,product, COLA 750ML ,Cola 750ml
+2025-04.csv,1533,INV018252,2,state,,Telangana
+2025-04.csv,1637,INV018294,2,product, BHUJIA 150G ,Bhujia 150g
+2025-04.csv,1639,INV018295,1,invoice_date,11/04/2025,2025-04-11
+2025-04.csv,1693,INV018313,2,duplicate,,remove
+2025-04.csv,1751,INV018338,1,product, ORANGE 200ML ,Orange 200ml
+2025-04.csv,1775,INV018348,1,state,,Andhra Pradesh
+2025-04.csv,1864,INV018377,1,product, MANGO 250ML ,Mango 250ml
+2025-04.csv,1977,INV018419,1,product, LIME 300ML ,Lime 300ml
+2025-04.csv,2016,INV018435,2,state,,Andhra Pradesh
+2025-04.csv,2019,INV018436,2,invoice_date,16/04/2025,2025-04-16
+2025-04.csv,2090,INV018463,3,product, TEA 500ML ,Tea 500ml
+2025-04.csv,2095,INV018464,3,duplicate,,remove
+2025-04.csv,2204,INV018505,2,product, NOODLES 280G ,Noodles 280g
+2025-04.csv,2258,INV018523,2,state,,Puducherry
+2025-04.csv,2317,INV018544,2,product, TEA 500ML ,Tea 500ml
+2025-04.csv,2399,INV018573,2,invoice_date,15/04/2025,2025-04-15
+2025-04.csv,2430,INV018586,4,product, CEREAL 300G ,Cereal 300g
+2025-04.csv,2497,INV018608,1,duplicate,,remove
+2025-04.csv,2500,INV018609,1,state,,Andhra Pradesh
+2025-04.csv,2544,INV018625,2,product, APPLE 1L ,Apple 1L
+2025-04.csv,2657,INV018665,4,product, POHA 500G ,Poha 500g
+2025-04.csv,2741,INV018697,3,state,,Chandigarh
+2025-04.csv,2770,INV018708,2,product, PEANUTS 100G ,Peanuts 100g
+2025-04.csv,2779,INV018712,2,invoice_date,26/04/2025,2025-04-26
+2025-04.csv,2883,INV018747,2,product, APPLE 1L ,Apple 1L
+2025-04.csv,2899,INV018751,3,duplicate,,remove
+2025-04.csv,2983,INV018778,1,state,,West Bengal
+2025-04.csv,2997,INV018784,2,product, BHUJIA 150G ,Bhujia 150g
+2025-04.csv,3110,INV018830,2,product, TEA 500ML ,Tea 500ml
+2025-04.csv,3159,INV018847,1,invoice_date,07/04/2025,2025-04-07
+2025-04.csv,3223,INV018867,3,product, WAFER 25G ,Wafer 25g
+2025-04.csv,3224,INV018867,4,state,,Odisha
+2025-04.csv,3301,INV018896,2,duplicate,,remove
+2025-04.csv,3337,INV018909,2,product, NOODLES 280G ,Noodles 280g
+2025-04.csv,3450,INV018949,5,product, CEREAL 300G ,Cereal 300g
+2025-04.csv,3466,INV018955,1,state,,Maharashtra
+2025-04.csv,3539,INV018981,2,invoice_date,20/04/2025,2025-04-20
+2025-05.csv,10,INV018990,3,product, PEANUTS 100G ,Peanuts 100g
+2025-05.csv,123,INV019035,4,product, POHA 500G ,Poha 500g
+2025-05.csv,150,INV019045,1,duplicate,,remove
+2025-05.csv,155,INV019047,2,state,,Gujarat
+2025-05.csv,237,INV019082,3,product, VERMICELLI 400G ,Vermicelli 400g
+2025-05.csv,350,INV019125,3,product, MURUKKU 200G ,Murukku 200g
+2025-05.csv,366,INV019132,1,invoice_date,21/05/2025,2025-05-21
+2025-05.csv,396,INV019142,2,state,,Odisha
+2025-05.csv,463,INV019169,3,product, PEANUTS 100G ,Peanuts 100g
+2025-05.csv,552,INV019202,2,duplicate,,remove
+2025-05.csv,577,INV019212,1,product, LIME 300ML ,Lime 300ml
+2025-05.csv,638,INV019231,4,state,,West Bengal
+2025-05.csv,690,INV019249,4,product, NOODLES 280G ,Noodles 280g
+2025-05.csv,746,INV019271,4,invoice_date,31/05/2025,2025-05-31
+2025-05.csv,803,INV019290,1,product, COLA 750ML ,Cola 750ml
+2025-05.csv,879,INV019314,1,state,,Puducherry
+2025-05.csv,916,INV019327,4,product, VERMICELLI 400G ,Vermicelli 400g
+2025-05.csv,954,INV019341,1,duplicate,,remove
+2025-05.csv,1030,INV019372,3,product, ALMOND 60G ,Almond 60g
+2025-05.csv,1121,INV019407,3,state,,Uttar Pradesh
+2025-05.csv,1126,INV019409,2,invoice_date,08/05/2025,2025-05-08
+2025-05.csv,1143,INV019414,3,product, CEREAL 300G ,Cereal 300g
+2025-05.csv,1256,INV019464,1,product, MANGO 250ML ,Mango 250ml
+2025-05.csv,1356,INV019497,3,duplicate,,remove
+2025-05.csv,1363,INV019499,4,state,,Maharashtra
+2025-05.csv,1370,INV019501,3,product, OATS 1KG ,Oats 1kg
+2025-05.csv,1483,INV019544,2,product, PUFFS 40G ,Puffs 40g
+2025-05.csv,1506,INV019554,1,invoice_date,29/05/2025,2025-05-29
+2025-05.csv,1596,INV019589,4,product, COCOA BITES 50G ,Cocoa bites 50g
+2025-05.csv,1604,INV019593,1,state,,Karnataka
+2025-05.csv,1709,INV019633,1,product, APPLE 1L ,Apple 1L
+2025-05.csv,1758,INV019652,4,duplicate,,remove
+2025-05.csv,1823,INV019674,3,product, PUFFS 40G ,Puffs 40g
+2025-05.csv,1846,INV019682,2,state,,Delhi
+2025-05.csv,1886,INV019697,2,invoice_date,30/05/2025,2025-05-30
+2025-05.csv,1936,INV019716,1,product, POHA 500G ,Poha 500g
+2025-05.csv,2049,INV019755,1,product, CEREAL 300G ,Cereal 300g
+2025-05.csv,2087,INV019771,1,state,,Uttar Pradesh
+2025-05.csv,2160,INV019799,4,duplicate,,remove
+2025-05.csv,2163,INV019801,2,product, PUFFS 40G ,Puffs 40g
+2025-05.csv,2266,INV019838,2,invoice_date,18/05/2025,2025-05-18
+2025-05.csv,2276,INV019843,2,product, OATS 1KG ,Oats 1kg
+2025-05.csv,2329,INV019862,2,state,,Kerala
+2025-05.csv,2389,INV019887,1,product, ALMOND 60G ,Almond 60g
+2025-05.csv,2502,INV019933,3,product, PASTA 500G ,Pasta 500g
+2025-05.csv,2562,INV019955,1,duplicate,,remove
+2025-05.csv,2571,INV019957,4,state,,Puducherry
+2025-05.csv,2616,INV019975,1,product, LIME 300ML ,Lime 300ml
+2025-05.csv,2646,INV019988,2,invoice_date,21/05/2025,2025-05-21
+2025-05.csv,2729,INV020021,1,product, APPLE 1L ,Apple 1L
+2025-05.csv,2812,INV020053,1,state,,Madhya Pradesh
+2025-05.csv,2842,INV020063,1,product, CHIPS 50G ,Chips 50g
+2025-05.csv,2955,INV020106,1,product, MIXTURE 200G ,Mixture 200g
+2025-05.csv,2964,INV020108,2,duplicate,,remove
+2025-05.csv,3026,INV020131,2,invoice_date,14/05/2025,2025-05-14
+2025-05.csv,3054,INV020142,2,state,,Odisha
+2025-05.csv,3069,INV020149,1,product, MIXTURE 200G ,Mixture 200g
+2025-05.csv,3182,INV020188,3,product, PASTA 500G ,Pasta 500g
+2025-05.csv,3295,INV020232,2,product, CHIPS 50G ,Chips 50g
+2025-05.csv,3295,INV020232,2,state,,Andhra Pradesh
+2025-05.csv,3366,INV020256,4,duplicate,,remove
+2025-05.csv,3406,INV020273,1,invoice_date,27/05/2025,2025-05-27
+2025-05.csv,3409,INV020274,1,product, TEA 500ML ,Tea 500ml
+2025-05.csv,3522,INV020316,3,product, CEREAL 300G ,Cereal 300g
+2025-05.csv,3537,INV020322,2,state,,Puducherry
+2025-05.csv,3635,INV020358,4,product, PEANUTS 100G ,Peanuts 100g
+2025-05.csv,3748,INV020397,3,product, POHA 500G ,Poha 500g
+2025-05.csv,3768,INV020404,3,duplicate,,remove
+2025-05.csv,3779,INV020408,2,state,,Maharashtra
+2025-05.csv,3786,INV020410,2,invoice_date,18/05/2025,2025-05-18
+2025-05.csv,3862,INV020439,2,product, APPLE 1L ,Apple 1L
+2025-06.csv,87,INV020478,4,product, NOODLES 280G ,Noodles 280g
+2025-06.csv,132,INV020494,2,state,,Kerala
+2025-06.csv,200,INV020517,2,product, PUFFS 40G ,Puffs 40g
+2025-06.csv,277,INV020543,4,invoice_date,23/06/2025,2025-06-23
+2025-06.csv,282,INV020544,4,duplicate,,remove
+2025-06.csv,314,INV020556,1,product, COLA 750ML ,Cola 750ml
+2025-06.csv,374,INV020574,1,state,,Maharashtra
+2025-06.csv,427,INV020592,2,product, PEANUTS 100G ,Peanuts 100g
+2025-06.csv,540,INV020633,4,product, MILK BAR 40G ,Milk bar 40g
+2025-06.csv,615,INV020658,3,state,,Chandigarh
+2025-06.csv,653,INV020674,1,product, COLA 750ML ,Cola 750ml
+2025-06.csv,657,INV020675,1,invoice_date,20/06/2025,2025-06-20
+2025-06.csv,684,INV020684,1,duplicate,,remove
+2025-06.csv,767,INV020714,1,product, MANGO 250ML ,Mango 250ml
+2025-06.csv,857,INV020745,3,state,,Madhya Pradesh
+2025-06.csv,880,INV020752,2,product, PASTA 500G ,Pasta 500g
+2025-06.csv,993,INV020793,3,product, NOODLES 280G ,Noodles 280g
+2025-06.csv,1037,INV020811,2,invoice_date,07/06/2025,2025-06-07
+2025-06.csv,1086,INV020829,1,duplicate,,remove
+2025-06.csv,1099,INV020833,1,state,,Odisha
+2025-06.csv,1107,INV020836,2,product, NOODLES 280G ,Noodles 280g
+2025-06.csv,1220,INV020876,2,product, MURUKKU 200G ,Murukku 200g
+2025-06.csv,1333,INV020917,2,product, POHA 500G ,Poha 500g
+2025-06.csv,1340,INV020920,1,state,,Puducherry
+2025-06.csv,1417,INV020947,3,invoice_date,28/06/2025,2025-06-28
+2025-06.csv,1446,INV020957,2,product, COLA 750ML ,Cola 750ml
+2025-06.csv,1488,INV020970,1,duplicate,,remove
+2025-06.csv,1560,INV020998,1,product, LIME 300ML ,Lime 300ml
+2025-06.csv,1582,INV021005,2,state,,Chandigarh
+2025-06.csv,1673,INV021045,1,product, BHUJIA 150G ,Bhujia 150g
+2025-06.csv,1786,INV021087,1,product, LIME 300ML ,Lime 300ml
+2025-06.csv,1797,INV021091,1,invoice_date,02/06/2025,2025-06-02
+2025-06.csv,1823,INV021100,2,state,,Odisha
+2025-06.csv,1890,INV021126,3,duplicate,,remove
+2025-06.csv,1900,INV021130,1,product, BHUJIA 150G ,Bhujia 150g
+2025-06.csv,2013,INV021173,1,product, COLA 750ML ,Cola 750ml
+2025-06.csv,2065,INV021192,1,state,,Uttar Pradesh
+2025-06.csv,2126,INV021216,1,product, MURUKKU 200G ,Murukku 200g
+2025-06.csv,2177,INV021237,1,invoice_date,29/06/2025,2025-06-29
+2025-06.csv,2239,INV021264,2,product, POHA 500G ,Poha 500g
+2025-06.csv,2292,INV021284,3,duplicate,,remove
+2025-06.csv,2307,INV021289,3,state,,Andhra Pradesh
+2025-06.csv,2353,INV021307,1,product, MANGO 250ML ,Mango 250ml
+2025-06.csv,2466,INV021349,4,product, NOODLES 280G ,Noodles 280g
+2025-06.csv,2548,INV021380,1,state,,Telangana
+2025-06.csv,2557,INV021383,2,invoice_date,23/06/2025,2025-06-23
+2025-06.csv,2579,INV021389,3,product, BHUJIA 150G ,Bhujia 150g
+2025-06.csv,2692,INV021430,1,product, MIXTURE 200G ,Mixture 200g
+2025-06.csv,2694,INV021430,2,duplicate,,remove
+2025-06.csv,2790,INV021465,3,state,,Telangana
+2025-06.csv,2806,INV021471,2,product, ALMOND 60G ,Almond 60g
+2025-06.csv,2919,INV021510,1,product, MANGO 250ML ,Mango 250ml
+2025-06.csv,2937,INV021515,1,invoice_date,09/06/2025,2025-06-09
+2025-06.csv,3031,INV021548,3,state,,Madhya Pradesh
+2025-06.csv,3032,INV021548,4,product, NOODLES 280G ,Noodles 280g
+2025-06.csv,3096,INV021572,1,duplicate,,remove
+2025-06.csv,3146,INV021592,4,product, MILK BAR 40G ,Milk bar 40g
+2025-06.csv,3259,INV021632,2,product, OATS 1KG ,Oats 1kg
+2025-06.csv,3273,INV021639,2,state,,Karnataka
+2025-06.csv,3317,INV021655,2,invoice_date,20/06/2025,2025-06-20
+2025-06.csv,3372,INV021675,2,product, MURUKKU 200G ,Murukku 200g
+2025-06.csv,3485,INV021715,2,product, APPLE 1L ,Apple 1L
+2025-06.csv,3498,INV021718,5,duplicate,,remove
+2025-06.csv,3515,INV021726,1,state,,Maharashtra
+2025-07.csv,80,INV021758,1,product, TEA 500ML ,Tea 500ml
+2025-07.csv,178,INV021796,1,invoice_date,15/07/2025,2025-07-15
+2025-07.csv,193,INV021801,1,product, MANGO 250ML ,Mango 250ml
+2025-07.csv,237,INV021816,4,state,,Maharashtra
+2025-07.csv,306,INV021843,1,product, MURUKKU 200G ,Murukku 200g
+2025-07.csv,381,INV021872,1,duplicate,,remove
+2025-07.csv,420,INV021885,1,product, PEANUTS 100G ,Peanuts 100g
+2025-07.csv,479,INV021907,1,state,,Uttar Pradesh
+2025-07.csv,533,INV021925,2,product, APPLE 1L ,Apple 1L
+2025-07.csv,558,INV021933,4,invoice_date,06/07/2025,2025-07-06
+2025-07.csv,646,INV021969,2,product, POHA 500G ,Poha 500g
+2025-07.csv,720,INV021998,1,state,,Kerala
+2025-07.csv,759,INV022012,1,product, COLA 750ML ,Cola 750ml
+2025-07.csv,783,INV022020,1,duplicate,,remove
+2025-07.csv,873,INV022053,1,product, LIME 300ML ,Lime 300ml
+2025-07.csv,938,INV022080,3,invoice_date,11/07/2025,2025-07-11
+2025-07.csv,962,INV022089,1,state,,Gujarat
+2025-07.csv,986,INV022097,3,product, CEREAL 300G ,Cereal 300g
+2025-07.csv,1099,INV022138,2,product, ORANGE 200ML ,Orange 200ml
+2025-07.csv,1185,INV022173,3,duplicate,,remove
+2025-07.csv,1204,INV022181,1,state,,Tamil Nadu
+2025-07.csv,1213,INV022184,3,product, CEREAL 300G ,Cereal 300g
+2025-07.csv,1318,INV022223,2,invoice_date,05/07/2025,2025-07-05
+2025-07.csv,1326,INV022225,3,product, WAFER 25G ,Wafer 25g
+2025-07.csv,1439,INV022273,2,product, TEA 500ML ,Tea 500ml
+2025-07.csv,1445,INV022275,2,state,,Telangana
+2025-07.csv,1552,INV022315,2,product, POHA 500G ,Poha 500g
+2025-07.csv,1587,INV022331,2,duplicate,,remove
+2025-07.csv,1666,INV022358,1,product, MURUKKU 200G ,Murukku 200g
+2025-07.csv,1687,INV022364,1,state,,Uttar Pradesh
+2025-07.csv,1698,INV022368,2,invoice_date,13/07/2025,2025-07-13
+2025-07.csv,1779,INV022397,1,product, MANGO 250ML ,Mango 250ml
+2025-07.csv,1892,INV022435,1,product, NOODLES 280G ,Noodles 280g
+2025-07.csv,1928,INV022447,1,state,,Uttar Pradesh
+2025-07.csv,1989,INV022470,1,duplicate,,remove
+2025-07.csv,2006,INV022475,4,product, OATS 1KG ,Oats 1kg
+2025-07.csv,2078,INV022502,1,invoice_date,30/07/2025,2025-07-30
+2025-07.csv,2119,INV022516,4,product, TRUFFLE 100G ,Truffle 100g
+2025-07.csv,2170,INV022535,1,state,,Puducherry
+2025-07.csv,2232,INV022557,2,product, BHUJIA 150G ,Bhujia 150g
+2025-07.csv,2345,INV022600,2,product, PEANUTS 100G ,Peanuts 100g
+2025-07.csv,2391,INV022615,1,duplicate,,remove
+2025-07.csv,2412,INV022621,2,state,,Andhra Pradesh
+2025-07.csv,2458,INV022638,2,invoice_date,29/07/2025,2025-07-29
+2025-07.csv,2459,INV022638,3,product, MILK BAR 40G ,Milk bar 40g
+2025-07.csv,2572,INV022681,1,product, PEANUTS 100G ,Peanuts 100g
+2025-07.csv,2653,INV022707,1,state,,Uttar Pradesh
+2025-07.csv,2685,INV022719,2,product, CEREAL 300G ,Cereal 300g
+2025-07.csv,2793,INV022757,2,duplicate,,remove
+2025-07.csv,2799,INV022759,2,product, CHIPS 50G ,Chips 50g
+2025-07.csv,2838,INV022772,3,invoice_date,06/07/2025,2025-07-06
+2025-07.csv,2895,INV022795,1,state,,Kerala
+2025-07.csv,2912,INV022802,1,product, APPLE 1L ,Apple 1L
+2025-07.csv,3025,INV022845,1,product, MIXTURE 200G ,Mixture 200g
+2025-07.csv,3136,INV022887,4,state,,Madhya Pradesh
+2025-07.csv,3138,INV022888,1,product, LIME 300ML ,Lime 300ml
+2025-08.csv,12,INV022912,1,duplicate,,remove
+2025-08.csv,35,INV022920,1,invoice_date,06/08/2025,2025-08-06
+2025-08.csv,69,INV022932,1,product, MIXTURE 200G ,Mixture 200g
+2025-08.csv,182,INV022978,2,product, WAFER 25G ,Wafer 25g
+2025-08.csv,195,INV022981,3,state,,West Bengal
+2025-08.csv,295,INV023018,2,product, PUFFS 40G ,Puffs 40g
+2025-08.csv,408,INV023061,1,product, MIXTURE 200G ,Mixture 200g
+2025-08.csv,414,INV023063,2,duplicate,,remove
+2025-08.csv,415,INV023063,3,invoice_date,20/08/2025,2025-08-20
+2025-08.csv,437,INV023074,1,state,,Gujarat
+2025-08.csv,522,INV023103,3,product, PASTA 500G ,Pasta 500g
+2025-08.csv,635,INV023144,1,product, PUFFS 40G ,Puffs 40g
+2025-08.csv,678,INV023162,2,state,,Tamil Nadu
+2025-08.csv,748,INV023187,2,product, MILK BAR 40G ,Milk bar 40g
+2025-08.csv,794,INV023205,1,invoice_date,04/08/2025,2025-08-04
+2025-08.csv,816,INV023212,3,duplicate,,remove
+2025-08.csv,862,INV023228,1,product, MANGO 250ML ,Mango 250ml
+2025-08.csv,920,INV023249,2,state,,Chandigarh
+2025-08.csv,975,INV023273,2,product, NOODLES 280G ,Noodles 280g
+2025-08.csv,1088,INV023318,3,product, VERMICELLI 400G ,Vermicelli 400g
+2025-08.csv,1161,INV023349,1,state,,Andhra Pradesh
+2025-08.csv,1174,INV023354,2,invoice_date,04/08/2025,2025-08-04
+2025-08.csv,1201,INV023367,1,product, PEANUTS 100G ,Peanuts 100g
+2025-08.csv,1218,INV023372,3,duplicate,,remove
+2025-08.csv,1315,INV023406,3,product, POHA 500G ,Poha 500g
+2025-08.csv,1403,INV023440,2,state,,West Bengal
+2025-08.csv,1428,INV023450,1,product, MANGO 250ML ,Mango 250ml
+2025-08.csv,1541,INV023490,3,product, CEREAL 300G ,Cereal 300g
+2025-08.csv,1554,INV023495,1,invoice_date,07/08/2025,2025-08-07
+2025-08.csv,1620,INV023519,2,duplicate,,remove
+2025-08.csv,1645,INV023529,5,state,,Delhi
+2025-08.csv,1655,INV023533,1,product, MANGO 250ML ,Mango 250ml
+2025-08.csv,1768,INV023575,1,product, APPLE 1L ,Apple 1L
+2025-08.csv,1881,INV023615,1,product, MIXTURE 200G ,Mixture 200g
+2025-08.csv,1886,INV023616,2,state,,Chandigarh
+2025-08.csv,1934,INV023634,2,invoice_date,22/08/2025,2025-08-22
+2025-08.csv,1994,INV023657,2,product, PUFFS 40G ,Puffs 40g
+2025-08.csv,2022,INV023667,2,duplicate,,remove
+2025-08.csv,2108,INV023698,2,product, MIXTURE 200G ,Mixture 200g
+2025-08.csv,2128,INV023706,1,state,,Tamil Nadu
+2025-08.csv,2221,INV023740,1,product, TEA 500ML ,Tea 500ml
+2025-08.csv,2314,INV023774,3,invoice_date,08/08/2025,2025-08-08
+2025-08.csv,2334,INV023781,3,product, VERMICELLI 400G ,Vermicelli 400g
+2025-08.csv,2369,INV023792,5,state,,West Bengal
+2025-08.csv,2424,INV023813,2,duplicate,,remove
+2025-08.csv,2448,INV023823,1,product, MIXTURE 200G ,Mixture 200g
+2025-08.csv,2561,INV023865,2,product, POHA 500G ,Poha 500g
+2025-08.csv,2611,INV023880,1,state,,Rajasthan
+2025-08.csv,2674,INV023909,1,product, MIXTURE 200G ,Mixture 200g
+2025-08.csv,2694,INV023915,3,invoice_date,01/08/2025,2025-08-01
+2025-08.csv,2787,INV023949,3,product, NOODLES 280G ,Noodles 280g
+2025-08.csv,2826,INV023964,4,duplicate,,remove
+2025-08.csv,2853,INV023975,1,state,,Maharashtra
+2025-08.csv,2901,INV023993,2,product, NOODLES 280G ,Noodles 280g
+2025-08.csv,3014,INV024031,2,product, POHA 500G ,Poha 500g
+2025-08.csv,3074,INV024058,1,invoice_date,28/08/2025,2025-08-28
+2025-08.csv,3094,INV024064,2,state,,Madhya Pradesh
+2025-08.csv,3127,INV024079,1,product, MIXTURE 200G ,Mixture 200g
+2025-08.csv,3228,INV024114,3,duplicate,,remove
+2025-08.csv,3241,INV024120,2,product, CHIPS 50G ,Chips 50g
+2025-09.csv,17,INV024156,1,state,,Delhi
+2025-09.csv,35,INV024160,2,product, APPLE 1L ,Apple 1L
+2025-09.csv,135,INV024194,1,invoice_date,03/09/2025,2025-09-03
+2025-09.csv,148,INV024197,1,product, COLA 750ML ,Cola 750ml
+2025-09.csv,258,INV024237,2,state,,Maharashtra
+2025-09.csv,261,INV024238,3,product, CHIPS 50G ,Chips 50g
+2025-09.csv,311,INV024256,4,duplicate,,remove
+2025-09.csv,375,INV024284,2,product, CEREAL 300G ,Cereal 300g
+2025-09.csv,488,INV024320,5,product, MURUKKU 200G ,Murukku 200g
+2025-09.csv,500,INV024324,3,state,,Odisha
+2025-09.csv,515,INV024332,1,invoice_date,04/09/2025,2025-09-04
+2025-09.csv,601,INV024362,1,product, CHIPS 50G ,Chips 50g
+2025-09.csv,713,INV024405,1,duplicate,,remove
+2025-09.csv,715,INV024405,3,product, VERMICELLI 400G ,Vermicelli 400g
+2025-09.csv,742,INV024414,3,state,,West Bengal
+2025-09.csv,828,INV024444,3,product, ALMOND 60G ,Almond 60g
+2025-09.csv,895,INV024470,2,invoice_date,01/09/2025,2025-09-01
+2025-09.csv,941,INV024485,2,product, ALMOND 60G ,Almond 60g
+2025-09.csv,983,INV024501,1,state,,Rajasthan
+2025-09.csv,1054,INV024526,2,product, BHUJIA 150G ,Bhujia 150g
+2025-09.csv,1115,INV024546,4,duplicate,,remove
+2025-09.csv,1168,INV024564,1,product, BHUJIA 150G ,Bhujia 150g
+2025-09.csv,1225,INV024582,4,state,,Rajasthan
+2025-09.csv,1275,INV024602,1,invoice_date,30/09/2025,2025-09-30
+2025-09.csv,1281,INV024603,3,product, OATS 1KG ,Oats 1kg
+2025-09.csv,1394,INV024645,2,product, PASTA 500G ,Pasta 500g
+2025-09.csv,1466,INV024672,3,state,,Tamil Nadu
+2025-09.csv,1507,INV024688,2,product, TRUFFLE 100G ,Truffle 100g
+2025-09.csv,1517,INV024692,1,duplicate,,remove
+2025-09.csv,1621,INV024730,1,product, PUFFS 40G ,Puffs 40g
+2025-09.csv,1655,INV024743,3,invoice_date,23/09/2025,2025-09-23
+2025-09.csv,1708,INV024766,3,state,,Tamil Nadu
+2025-09.csv,1734,INV024776,2,product, BHUJIA 150G ,Bhujia 150g
+2025-09.csv,1847,INV024820,1,product, LIME 300ML ,Lime 300ml
+2025-09.csv,1919,INV024848,2,duplicate,,remove
+2025-09.csv,1950,INV024858,3,state,,Chandigarh
+2025-09.csv,1961,INV024863,2,product, OATS 1KG ,Oats 1kg
+2025-09.csv,2035,INV024895,1,invoice_date,30/09/2025,2025-09-30
+2025-09.csv,2074,INV024910,2,product, MIXTURE 200G ,Mixture 200g
+2025-09.csv,2187,INV024949,2,product, MURUKKU 200G ,Murukku 200g
+2025-09.csv,2191,INV024951,2,state,,Gujarat
+2025-09.csv,2300,INV024988,2,product, WAFER 25G ,Wafer 25g
+2025-09.csv,2321,INV024994,4,duplicate,,remove
+2025-09.csv,2414,INV025026,2,product, PEANUTS 100G ,Peanuts 100g
+2025-09.csv,2415,INV025026,3,invoice_date,03/09/2025,2025-09-03
+2025-09.csv,2433,INV025031,3,state,,Telangana
+2025-09.csv,2527,INV025065,2,product, PEANUTS 100G ,Peanuts 100g
+2025-09.csv,2640,INV025105,1,product, PEANUTS 100G ,Peanuts 100g
+2025-09.csv,2674,INV025117,4,state,,Odisha
+2025-09.csv,2723,INV025136,1,duplicate,,remove
+2025-09.csv,2754,INV025146,1,product, LIME 300ML ,Lime 300ml
+2025-09.csv,2795,INV025159,5,invoice_date,29/09/2025,2025-09-29
+2025-09.csv,2867,INV025184,4,product, DARK BAR 80G ,Dark bar 80g
+2025-09.csv,2916,INV025202,3,state,,Karnataka
+2025-09.csv,2980,INV025223,2,product, DARK BAR 80G ,Dark bar 80g
+2025-09.csv,3093,INV025274,1,product, LIME 300ML ,Lime 300ml
+2025-09.csv,3125,INV025282,5,duplicate,,remove
+2025-09.csv,3158,INV025293,3,state,,Karnataka
+2025-09.csv,3175,INV025298,5,invoice_date,01/09/2025,2025-09-01
+2025-09.csv,3207,INV025311,2,product, CHIPS 50G ,Chips 50g
+2025-09.csv,3320,INV025353,2,product, MILK BAR 40G ,Milk bar 40g
+2025-09.csv,3399,INV025382,2,state,,West Bengal
+2025-09.csv,3433,INV025395,1,product, LIME 300ML ,Lime 300ml
+2025-10.csv,42,INV025429,2,duplicate,,remove
+2025-10.csv,62,INV025437,2,product, PEANUTS 100G ,Peanuts 100g
+2025-10.csv,70,INV025439,2,invoice_date,23/10/2025,2025-10-23
+2025-10.csv,156,INV025471,1,state,,West Bengal
+2025-10.csv,175,INV025478,1,product, COLA 750ML ,Cola 750ml
+2025-10.csv,288,INV025520,1,product, TEA 500ML ,Tea 500ml
+2025-10.csv,397,INV025560,1,state,,Puducherry
+2025-10.csv,401,INV025561,1,product, TEA 500ML ,Tea 500ml
+2025-10.csv,444,INV025573,5,duplicate,,remove
+2025-10.csv,450,INV025575,2,invoice_date,28/10/2025,2025-10-28
+2025-10.csv,515,INV025603,1,product, PEANUTS 100G ,Peanuts 100g
+2025-10.csv,628,INV025647,3,product, MIXTURE 200G ,Mixture 200g
+2025-10.csv,639,INV025651,3,state,,Rajasthan
+2025-10.csv,741,INV025688,3,product, TRUFFLE 100G ,Truffle 100g
+2025-10.csv,829,INV025718,3,invoice_date,03/10/2025,2025-10-03
+2025-10.csv,846,INV025722,5,duplicate,,remove
+2025-10.csv,855,INV025727,1,product, LIME 300ML ,Lime 300ml
+2025-10.csv,881,INV025735,1,state,,Maharashtra
+2025-10.csv,968,INV025772,1,product, MIXTURE 200G ,Mixture 200g
+2025-10.csv,1081,INV025811,2,product, BHUJIA 150G ,Bhujia 150g
+2025-10.csv,1122,INV025828,1,state,,Karnataka
+2025-10.csv,1194,INV025856,1,product, CHIPS 50G ,Chips 50g
+2025-10.csv,1209,INV025861,1,invoice_date,07/10/2025,2025-10-07
+2025-10.csv,1248,INV025875,3,duplicate,,remove
+2025-10.csv,1308,INV025897,1,product, ORANGE 200ML ,Orange 200ml
+2025-10.csv,1364,INV025919,3,state,,Kerala
+2025-10.csv,1421,INV025937,1,product, PEANUTS 100G ,Peanuts 100g
+2025-10.csv,1534,INV025983,4,product, OATS 1KG ,Oats 1kg
+2025-10.csv,1589,INV026003,3,invoice_date,25/10/2025,2025-10-25
+2025-10.csv,1605,INV026008,5,state,,Gujarat
+2025-10.csv,1647,INV026025,2,product, OATS 1KG ,Oats 1kg
+2025-10.csv,1650,INV026026,2,duplicate,,remove
+2025-10.csv,1761,INV026067,2,product, MIXTURE 200G ,Mixture 200g
+2025-10.csv,1847,INV026096,1,state,,Telangana
+2025-10.csv,1874,INV026106,1,product, CHIPS 50G ,Chips 50g
+2025-10.csv,1969,INV026143,2,invoice_date,15/10/2025,2025-10-15
+2025-10.csv,1987,INV026150,3,product, OATS 1KG ,Oats 1kg
+2025-10.csv,2052,INV026173,1,duplicate,,remove
+2025-10.csv,2089,INV026184,2,state,,Kerala
+2025-10.csv,2101,INV026187,3,product, MILK BAR 40G ,Milk bar 40g
+2025-10.csv,2214,INV026231,2,product, POHA 500G ,Poha 500g
+2025-10.csv,2327,INV026270,4,product, OATS 1KG ,Oats 1kg
+2025-10.csv,2330,INV026271,2,state,,Kerala
+2025-10.csv,2349,INV026280,2,invoice_date,26/10/2025,2025-10-26
+2025-10.csv,2440,INV026312,2,product, MIXTURE 200G ,Mixture 200g
+2025-10.csv,2454,INV026316,3,duplicate,,remove
+2025-10.csv,2554,INV026354,1,product, POHA 500G ,Poha 500g
+2025-10.csv,2572,INV026360,4,state,,West Bengal
+2025-10.csv,2667,INV026397,1,product, OATS 1KG ,Oats 1kg
+2025-10.csv,2729,INV026422,1,invoice_date,19/10/2025,2025-10-19
+2025-10.csv,2780,INV026440,1,product, MANGO 250ML ,Mango 250ml
+2025-10.csv,2813,INV026452,2,state,,Telangana
+2025-10.csv,2856,INV026469,4,duplicate,,remove
+2025-10.csv,2894,INV026486,2,product, NOODLES 280G ,Noodles 280g
+2025-10.csv,3007,INV026526,3,product, COCOA BITES 50G ,Cocoa bites 50g
+2025-10.csv,3055,INV026544,3,state,,Odisha
+2025-10.csv,3109,INV026564,2,invoice_date,02/10/2025,2025-10-02
+2025-10.csv,3120,INV026567,2,product, PUFFS 40G ,Puffs 40g
+2025-10.csv,3233,INV026615,4,product, NOODLES 280G ,Noodles 280g
+2025-10.csv,3258,INV026625,4,duplicate,,remove
+2025-10.csv,3297,INV026642,1,state,,Uttar Pradesh
+2025-10.csv,3347,INV026658,1,product, COLA 750ML ,Cola 750ml
+2025-10.csv,3460,INV026699,3,product, MIXTURE 200G ,Mixture 200g
+2025-10.csv,3489,INV026709,3,invoice_date,31/10/2025,2025-10-31
+2025-10.csv,3538,INV026725,3,state,,Tamil Nadu
+2025-10.csv,3573,INV026739,2,product, POHA 500G ,Poha 500g
+2025-10.csv,3660,INV026768,2,duplicate,,remove
+2025-10.csv,3687,INV026778,2,product, POHA 500G ,Poha 500g
+2025-10.csv,3780,INV026812,3,state,,Delhi
+2025-10.csv,3800,INV026819,1,product, PASTA 500G ,Pasta 500g
+2025-10.csv,3869,INV026842,3,invoice_date,07/10/2025,2025-10-07
+2025-10.csv,3913,INV026856,2,product, OATS 1KG ,Oats 1kg
+2025-11.csv,33,INV026894,3,state,,Tamil Nadu
+2025-11.csv,38,INV026896,2,product, TEA 500ML ,Tea 500ml
+2025-11.csv,74,INV026908,1,duplicate,,remove
+2025-11.csv,152,INV026934,1,product, TEA 500ML ,Tea 500ml
+2025-11.csv,261,INV026974,2,invoice_date,10/11/2025,2025-11-10
+2025-11.csv,265,INV026976,1,product, PEANUTS 100G ,Peanuts 100g
+2025-11.csv,275,INV026979,4,state,,West Bengal
+2025-11.csv,378,INV027020,1,product, ALMOND 60G ,Almond 60g
+2025-11.csv,476,INV027057,3,duplicate,,remove
+2025-11.csv,492,INV027063,1,product, WAFER 25G ,Wafer 25g
+2025-11.csv,517,INV027073,4,state,,Uttar Pradesh
+2025-11.csv,605,INV027102,4,product, PASTA 500G ,Pasta 500g
+2025-11.csv,641,INV027114,3,invoice_date,21/11/2025,2025-11-21
+2025-11.csv,718,INV027146,1,product, LIME 300ML ,Lime 300ml
+2025-11.csv,758,INV027159,2,state,,Tamil Nadu
+2025-11.csv,831,INV027188,2,product, ALMOND 60G ,Almond 60g
+2025-11.csv,878,INV027205,3,duplicate,,remove
+2025-11.csv,945,INV027229,3,product, OATS 1KG ,Oats 1kg
+2025-11.csv,1000,INV027249,2,state,,Madhya Pradesh
+2025-11.csv,1021,INV027259,1,invoice_date,22/11/2025,2025-11-22
+2025-11.csv,1058,INV027274,1,product, DARK BAR 80G ,Dark bar 80g
+2025-11.csv,1171,INV027317,1,product, MIXTURE 200G ,Mixture 200g
+2025-11.csv,1241,INV027344,1,state,,Telangana
+2025-11.csv,1280,INV027357,4,duplicate,,remove
+2025-11.csv,1285,INV027360,1,product, COLA 750ML ,Cola 750ml
+2025-11.csv,1398,INV027398,2,product, COCOA BITES 50G ,Cocoa bites 50g
+2025-11.csv,1401,INV027400,1,invoice_date,25/11/2025,2025-11-25
+2025-11.csv,1483,INV027426,2,state,,Puducherry
+2025-11.csv,1511,INV027435,2,product, TRUFFLE 100G ,Truffle 100g
+2025-11.csv,1624,INV027475,2,product, OATS 1KG ,Oats 1kg
+2025-11.csv,1682,INV027495,1,duplicate,,remove
+2025-11.csv,1725,INV027512,1,state,,Andhra Pradesh
+2025-11.csv,1738,INV027516,4,product, OATS 1KG ,Oats 1kg
+2025-11.csv,1781,INV027535,1,invoice_date,09/11/2025,2025-11-09
+2025-11.csv,1851,INV027562,1,product, ORANGE 200ML ,Orange 200ml
+2025-11.csv,1964,INV027604,1,product, TRUFFLE 100G ,Truffle 100g
+2025-11.csv,1966,INV027605,1,state,,Gujarat
+2025-11.csv,2077,INV027642,1,product, BHUJIA 150G ,Bhujia 150g
+2025-11.csv,2084,INV027643,5,duplicate,,remove
+2025-11.csv,2161,INV027673,3,invoice_date,06/11/2025,2025-11-06
+2025-11.csv,2191,INV027684,3,product, CEREAL 300G ,Cereal 300g
+2025-11.csv,2208,INV027690,2,state,,Maharashtra
+2025-11.csv,2304,INV027725,4,product, DARK BAR 80G ,Dark bar 80g
+2025-11.csv,2417,INV027767,1,product, BHUJIA 150G ,Bhujia 150g
+2025-11.csv,2449,INV027781,1,state,,Odisha
+2025-11.csv,2486,INV027794,1,duplicate,,remove
+2025-11.csv,2531,INV027812,1,product, CHIPS 50G ,Chips 50g
+2025-11.csv,2541,INV027816,1,invoice_date,08/11/2025,2025-11-08
+2025-11.csv,2644,INV027855,3,product, DARK BAR 80G ,Dark bar 80g
+2025-11.csv,2691,INV027871,4,state,,Rajasthan
+2025-11.csv,2757,INV027896,3,product, ALMOND 60G ,Almond 60g
+2025-11.csv,2870,INV027939,1,product, COLA 750ML ,Cola 750ml
+2025-11.csv,2888,INV027943,3,duplicate,,remove
+2025-11.csv,2921,INV027954,1,invoice_date,05/11/2025,2025-11-05
+2025-11.csv,2933,INV027958,2,state,,Tamil Nadu
+2025-11.csv,2984,INV027975,1,product, MIXTURE 200G ,Mixture 200g
+2025-11.csv,3097,INV028011,2,product, ALMOND 60G ,Almond 60g
+2025-11.csv,3174,INV028044,1,state,,Tamil Nadu
+2025-11.csv,3210,INV028058,2,product, COLA 750ML ,Cola 750ml
+2025-11.csv,3290,INV028086,2,duplicate,,remove
+2025-11.csv,3301,INV028090,2,invoice_date,24/11/2025,2025-11-24
+2025-11.csv,3324,INV028098,1,product, PUFFS 40G ,Puffs 40g
+2025-11.csv,3416,INV028131,1,state,,Gujarat
+2025-11.csv,3437,INV028137,2,product, MURUKKU 200G ,Murukku 200g
+2025-11.csv,3550,INV028173,2,product, WAFER 25G ,Wafer 25g
+2025-11.csv,3657,INV028216,1,state,,Kerala
+2025-11.csv,3663,INV028219,2,product, MURUKKU 200G ,Murukku 200g
+2025-11.csv,3680,INV028226,2,invoice_date,10/11/2025,2025-11-10
+2025-11.csv,3692,INV028231,2,duplicate,,remove
+2025-12.csv,56,INV028264,3,product, COCOA BITES 50G ,Cocoa bites 50g
+2025-12.csv,169,INV028309,2,product, TEA 500ML ,Tea 500ml
+2025-12.csv,178,INV028311,3,state,,Karnataka
+2025-12.csv,282,INV028344,2,product, VERMICELLI 400G ,Vermicelli 400g
+2025-12.csv,339,INV028365,2,invoice_date,15/12/2025,2025-12-15
+2025-12.csv,373,INV028378,1,duplicate,,remove
+2025-12.csv,396,INV028388,2,product, COLA 750ML ,Cola 750ml
+2025-12.csv,420,INV028397,1,state,,Madhya Pradesh
+2025-12.csv,509,INV028429,1,product, LIME 300ML ,Lime 300ml
+2025-12.csv,622,INV028471,3,product, OATS 1KG ,Oats 1kg
+2025-12.csv,661,INV028485,2,state,,Andhra Pradesh
+2025-12.csv,719,INV028508,3,invoice_date,14/12/2025,2025-12-14
+2025-12.csv,735,INV028515,1,product, WAFER 25G ,Wafer 25g
+2025-12.csv,775,INV028530,2,duplicate,,remove
+2025-12.csv,849,INV028556,2,product, COCOA BITES 50G ,Cocoa bites 50g
+2025-12.csv,903,INV028585,1,state,,Chandigarh
+2025-12.csv,962,INV028605,2,product, PASTA 500G ,Pasta 500g
+2025-12.csv,1075,INV028645,3,product, PUFFS 40G ,Puffs 40g
+2025-12.csv,1099,INV028653,3,invoice_date,30/12/2025,2025-12-30
+2025-12.csv,1144,INV028669,3,state,,Karnataka
+2025-12.csv,1177,INV028681,2,duplicate,,remove
+2025-12.csv,1189,INV028686,2,product, MIXTURE 200G ,Mixture 200g
+2025-12.csv,1302,INV028727,3,product, COCOA BITES 50G ,Cocoa bites 50g
+2025-12.csv,1386,INV028762,2,state,,Uttar Pradesh
+2025-12.csv,1415,INV028772,1,product, APPLE 1L ,Apple 1L
+2025-12.csv,1479,INV028793,2,invoice_date,28/12/2025,2025-12-28
+2025-12.csv,1528,INV028817,1,product, MILK BAR 40G ,Milk bar 40g
+2025-12.csv,1579,INV028833,1,duplicate,,remove
+2025-12.csv,1628,INV028852,2,state,,Delhi
+2025-12.csv,1642,INV028856,5,product, POHA 500G ,Poha 500g
+2025-12.csv,1755,INV028896,3,product, POHA 500G ,Poha 500g
+2025-12.csv,1859,INV028934,2,invoice_date,10/12/2025,2025-12-10
+2025-12.csv,1868,INV028937,1,product, TEA 500ML ,Tea 500ml
+2025-12.csv,1869,INV028937,2,state,,Chandigarh
+2025-12.csv,1981,INV028976,3,duplicate,,remove
+2025-12.csv,1982,INV028976,4,product, NOODLES 280G ,Noodles 280g
+2025-12.csv,2095,INV029021,1,product, BHUJIA 150G ,Bhujia 150g
+2025-12.csv,2111,INV029027,1,state,,Andhra Pradesh
+2025-12.csv,2208,INV029064,3,product, MILK BAR 40G ,Milk bar 40g
+2025-12.csv,2239,INV029073,1,invoice_date,16/12/2025,2025-12-16
+2025-12.csv,2321,INV029105,1,product, MILK BAR 40G ,Milk bar 40g
+2025-12.csv,2352,INV029117,2,state,,West Bengal
+2025-12.csv,2383,INV029129,2,duplicate,,remove
+2025-12.csv,2435,INV029148,3,product, BHUJIA 150G ,Bhujia 150g
+2025-12.csv,2548,INV029187,4,product, MILK BAR 40G ,Milk bar 40g
+2025-12.csv,2594,INV029204,1,state,,Rajasthan
+2025-12.csv,2619,INV029213,5,invoice_date,25/12/2025,2025-12-25
+2025-12.csv,2661,INV029229,2,product, PASTA 500G ,Pasta 500g
+2025-12.csv,2774,INV029271,4,product, PASTA 500G ,Pasta 500g
+2025-12.csv,2785,INV029274,3,duplicate,,remove
+2025-12.csv,2836,INV029295,2,state,,Odisha
+2025-12.csv,2888,INV029311,2,product, VERMICELLI 400G ,Vermicelli 400g
+2025-12.csv,2999,INV029357,2,invoice_date,03/12/2025,2025-12-03
+2025-12.csv,3001,INV029357,4,product, POHA 500G ,Poha 500g
+2025-12.csv,3077,INV029386,1,state,,Telangana
+2025-12.csv,3114,INV029402,1,product, APPLE 1L ,Apple 1L
+2025-12.csv,3187,INV029430,2,duplicate,,remove
+2025-12.csv,3228,INV029443,2,product, POHA 500G ,Poha 500g
+2025-12.csv,3319,INV029478,1,state,,West Bengal
+2025-12.csv,3341,INV029484,2,product, ALMOND 60G ,Almond 60g
+2025-12.csv,3379,INV029496,4,invoice_date,12/12/2025,2025-12-12
+2025-12.csv,3454,INV029523,1,product, LIME 300ML ,Lime 300ml
+2025-12.csv,3560,INV029562,4,state,,Kerala
+2025-12.csv,3567,INV029564,3,product, ALMOND 60G ,Almond 60g
+2025-12.csv,3589,INV029573,1,duplicate,,remove
+2025-12.csv,3681,INV029609,2,product, WAFER 25G ,Wafer 25g
+2025-12.csv,3759,INV029638,1,invoice_date,12/12/2025,2025-12-12

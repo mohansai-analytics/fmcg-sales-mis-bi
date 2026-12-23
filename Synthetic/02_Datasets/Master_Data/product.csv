@@ -1,0 +1,25 @@
+sku,product,category,list_inr,cost_inr
+1,Mango 250ml,Beverages,23,17.12
+2,Lime 300ml,Beverages,18,11.84
+3,Apple 1L,Beverages,92,69.29
+4,Cola 750ml,Beverages,37,23.57
+5,Orange 200ml,Beverages,17,10.75
+6,Tea 500ml,Beverages,44,30.65
+7,Chips 50g,Snacks,16,11.14
+8,Mixture 200g,Snacks,56,40.65
+9,Peanuts 100g,Snacks,32,23.76
+10,Bhujia 150g,Snacks,41,26.2
+11,Puffs 40g,Snacks,13,8.76
+12,Murukku 200g,Snacks,64,51.65
+13,Milk bar 40g,Chocolate,35,25.79
+14,Dark bar 80g,Chocolate,89,62.87
+15,Wafer 25g,Chocolate,16,11.3
+16,Truffle 100g,Chocolate,120,77.19
+17,Almond 60g,Chocolate,62,38.91
+18,Cocoa bites 50g,Chocolate,48,29.32
+19,Pasta 500g,Packaged food,77,62.2
+20,Oats 1kg,Packaged food,152,116.64
+21,Noodles 280g,Packaged food,59,43.61
+22,Poha 500g,Packaged food,38,25.69
+23,Vermicelli 400g,Packaged food,48,30.66
+24,Cereal 300g,Packaged food,128,97.63
