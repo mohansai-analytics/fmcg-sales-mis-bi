@@ -1,0 +1,9 @@
+folder,page,visuals,slicers,types,status
+PowerBI,Operational detail (synthetic),9,2,"{'lineChart': 1, 'clusteredBarChart': 1, 'card': 4, 'tableEx': 1, 'slicer': 2}",Source checks only
+PowerBI,US public data,10,3,"{'clusteredColumnChart': 1, 'card': 4, 'slicer': 3, 'tableEx': 1, 'lineChart': 1}",Source checks only
+PowerBI,Company performance (synthetic),9,2,"{'card': 4, 'lineChart': 1, 'slicer': 2, 'tableEx': 1, 'clusteredBarChart': 1}",Source checks only
+Synthetic/PowerBI,Product economics,11,4,"{'tableEx': 1, 'card': 4, 'clusteredBarChart': 1, 'slicer': 4, 'lineChart': 1}",Source checks only
+Synthetic/PowerBI,Distribution network,11,4,"{'clusteredBarChart': 1, 'card': 4, 'tableEx': 1, 'clusteredColumnChart': 1, 'slicer': 4}",Source checks only
+Synthetic/PowerBI,Dispatch and fulfilment,11,4,"{'slicer': 4, 'lineChart': 1, 'clusteredBarChart': 1, 'card': 4, 'tableEx': 1}",Source checks only
+Synthetic/PowerBI,Executive overview,11,4,"{'clusteredBarChart': 1, 'card': 4, 'slicer': 4, 'tableEx': 1, 'lineChart': 1}",Source checks only
+Synthetic/PowerBI,Outlet and invoice detail,10,4,"{'card': 4, 'slicer': 4, 'tableEx': 2}",Source checks only
