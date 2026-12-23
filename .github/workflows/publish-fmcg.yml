@@ -1,0 +1,45 @@
+name: Verify and publish FMCG files
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-fmcg.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'mohansai-analytics/fmcg-sales-mis-bi'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Extract only missing files from the verified backup
+        shell: python
+        run: |
+          from pathlib import Path
+          from hashlib import sha256
+          from zipfile import ZipFile
+          archive = Path('FMCG_Sales_MIS.zip')
+          if sha256(archive.read_bytes()).hexdigest() != 'e662921098ada66471c9fd7e984fef22bd83ca1344fe7d8a5839befe7a4840f9':
+              raise ValueError('Unexpected archive')
+          with ZipFile(archive) as z:
+              sums = {line[66:]:line[:64] for line in z.read('SHA256SUMS.txt').decode().splitlines()}
+              for name, checksum in sums.items():
+                  data = z.read(name)
+                  dest = Path(name)
+                  if sha256(data).hexdigest() != checksum or dest.is_absolute() or '..' in dest.parts:
+                      raise ValueError(name)
+                  if name in {'.gitignore','README.md','Excel_Reports/Review.xlsx'}:
+                      continue
+                  if dest.exists():
+                      if dest.read_bytes() != data:
+                          raise ValueError('Existing file differs ' + name)
+                      continue
+                  dest.parent.mkdir(parents=True,exist_ok=True)
+                  with dest.open('xb') as fp:
+                      fp.write(data)
+      - name: Publish project folders without rewriting history
+        run: |
+          git add -- Business_Analysis Cleaned_Data Data_Quality_Report Database Documentation PowerBI Query_Results Raw_Data SQL_Queries Synthetic
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Publish verified FMCG inputs, cleaned data, Power BI projects and SQL results'
+          git push origin HEAD:main
