@@ -1,5 +1,16 @@
 # FMCG sales and distribution
 
+## 2025 operating review
+
+[Interactive Excel dashboard](Executive.xlsx) · [Power BI source and DAX tests](Management_PBIP.zip) · [Validation](Dashboard_QA.md) · [Results](Reconciled.csv) · [Defect register](Dashboard_Defects.csv)
+
+Choose a scope in B2 to compare 2025 with 2024. Breakdown compares all groups. The operating data are synthetic. External US benchmarks appear separately in Review.xlsx and on the benchmark report page.
+
+![Executive workbook rendered with LibreOffice](Executive.png)
+
+The revised Power BI source compares Net INR vs Plan INR by month and shows Profit INR by distributor. Extract the full archive and open Management/Sales.pbip. The existing PowerBI folder preserves the earlier version. Native desktop testing and PBIX export are pending.
+
+
 **The simulated distributor sold ₹97.45 million in 2025, ₹3.36 million below plan.** Sales rose 14.8% against 2024. Andhra Pradesh had the largest annual gap. Start with the territory breakdown, then check whether weak product margins or dispatch delays warrant investigation. The figures describe a fictional distributor.
 
 [Operations workbook](Operations.xlsx) · [Management PDF](Management.pdf) · [Commercial analysis](Synthetic/08_Project_Insights/Findings.md) · [Reconciliation](Verification/Reconciliation.csv)
